@@ -1,0 +1,9 @@
+{
+  "_comentario": "Parametros do sistema de destino que mudam o resultado das regras. Ajuste para o ambiente testado.",
+  "cadastros_cliente_obrigatorio_cpf": "SIM",
+  "cadastros_cliente_duplicado_cpf": "NAO",
+  "cadastros_cliente_duplicado_cnpj": "NAO",
+  "cadastros_produto_duplicado_nome": "NAO",
+  "estoque_precificacao_tipo": "Mark-up",
+  "bebida_exige_cest": false
+}

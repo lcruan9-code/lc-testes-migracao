@@ -1,0 +1,23 @@
+# dados de clientes e artefatos de rodada (nunca versionar)
+*.sql
+backups/
+registros/
+saida*/
+vm_resultados/
+job_*.json
+.sdd/snap_*.json
+.sdd/resultados*.json
+.sdd/*.log
+.sdd/brief-*.md
+rede.txt
+*.cnf
+# avulsos com credencial de teste
+vm_q.ps1
+vm_restaura.ps1
+vm_ver.ps1
+vm_rodada.ps1
+vm_antes.ps1
+vm_depois.ps1
+# python
+__pycache__/
+.pytest_cache/

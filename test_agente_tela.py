@@ -1,0 +1,104 @@
+import json
+from pathlib import Path
+
+import pytest
+
+import agente_tela as ag
+import enviar_tela as en
+
+
+class Falso:
+    def __init__(self, tela=(2912, 1638)):
+        self._tela, self.log = tela, []
+
+    def tela(self): return self._tela
+    def mover(self, x, y): self.log.append(("mover", x, y))
+    def clicar(self, x, y, vezes=1, botao="left"): self.log.append(("clicar", x, y, vezes, botao))
+    def digitar(self, t): self.log.append(("digitar", t))
+    def tecla(self, t): self.log.append(("tecla", tuple(t)))
+    def rolar(self, x, y, c): self.log.append(("rolar", x, y, c))
+    def foto(self, reg, caminho):
+        self.log.append(("foto", reg)); Path(caminho).write_bytes(b"png")
+
+
+def test_traduz_teclas():
+    assert ag.traduzir_tecla("Return") == ["enter"]
+    assert ag.traduzir_tecla("ctrl+A") == ["ctrl", "a"]
+    assert ag.traduzir_tecla("BackSpace") == ["backspace"]
+
+
+def test_escala_coordenadas_para_a_tela_real():
+    assert ag.escalar((728, 409), (2912, 1638)) == (1456, 818)
+    assert ag.escalar_regiao((480, 270, 980, 440), (1456, 819)) == (480, 270, 500, 170)
+
+
+def test_executa_cliques_digita_e_zoom(tmp_path):
+    d = Falso((1456, 819))
+    acoes = [{"action": "left_click", "coordinate": [10, 20]},
+             {"action": "double_click", "coordinate": [30, 40]},
+             {"action": "type", "text": "100000"},
+             {"action": "key", "text": "Return"},
+             {"action": "zoom", "region": [0, 0, 100, 50]}]
+    imgs = ag.executar_acoes(acoes, tmp_path, d)
+    assert d.log[0] == ("clicar", 10, 20, 1, "left")
+    assert d.log[1] == ("clicar", 30, 40, 2, "left")
+    assert ("digitar", "100000") in d.log and ("tecla", ("enter",)) in d.log
+    assert imgs == ["01_zoom.png"] and (tmp_path / imgs[0]).exists()
+
+
+def test_acao_fora_da_lista_e_recusada(tmp_path):
+    with pytest.raises(ag.ErroAgente):
+        ag.executar_acoes([{"action": "shell", "text": "del *"}], tmp_path, Falso())
+
+
+def test_senha_vem_do_ambiente_e_nao_do_job(tmp_path):
+    d = Falso()
+    ag.executar_acoes([{"action": "type", "text": "{senha}"}], tmp_path, d, senha="xyz")
+    assert ("digitar", "xyz") in d.log
+    with pytest.raises(ag.ErroAgente):
+        ag.executar_acoes([{"action": "type", "text": "{senha}"}], tmp_path, Falso(), senha=None)
+
+
+def test_texto_nao_ascii_e_recusado(tmp_path):
+    with pytest.raises(ag.ErroAgente):
+        ag.executar_acoes([{"action": "type", "text": "ação"}], tmp_path, Falso())
+
+
+def test_fila_ponta_a_ponta(tmp_path, monkeypatch):
+    monkeypatch.setattr(ag, "op_lc", lambda op, estado: f"{op} simulado")
+    roteiro = {"_login": {"sequencia": [{"action": "type", "text": "{senha}"}]}}
+    casos = [{"tela": "produto", "id": 1, "caso": "base",
+              "acoes": [{"action": "left_click", "coordinate": [1, 1]}, {"action": "zoom", "region": [0, 0, 10, 10]}]}]
+    job = en.montar_job(casos, roteiro, abrir_lc=False)
+    assert "xyz" not in json.dumps(job)
+    jid = en.enviar(tmp_path, job)
+    ag.servir(tmp_path, Falso(), "xyz", uma_vez=True)
+    res = en.aguardar(tmp_path, jid, timeout=2)
+    assert res["ok"] and [e["nome"] for e in res["etapas"]][-1] == "produto 1 base"
+    assert (tmp_path / "feito" / jid / res["etapas"][-1]["imagens"][0]).exists()
+
+
+def test_falha_numa_etapa_para_o_job(tmp_path):
+    job = {"id": "j1", "etapas": [{"nome": "ruim", "acoes": [{"action": "shell"}]},
+                                  {"nome": "nao roda", "acoes": []}]}
+    en.enviar(tmp_path, job)
+    ag.servir(tmp_path, Falso(), None, uma_vez=True)
+    res = en.aguardar(tmp_path, "j1", timeout=2)
+    assert not res["ok"] and len(res["etapas"]) == 1
+
+
+def test_foco_com_falha_para_o_job(tmp_path, monkeypatch):
+    class R:  # resultado falso do powershell
+        returncode, stderr, stdout = 1, "bloqueado", ""
+    monkeypatch.setattr(ag.subprocess, "run", lambda *a, **k: R())
+    monkeypatch.setattr(ag.time, "sleep", lambda s: None)
+    res = ag.rodar_job({"id": "f", "etapas": [{"nome": "foco", "op_lc": "foco"}, {"nome": "x", "acoes": []}]},
+                       tmp_path, Falso(), None, tmp_path)
+    assert not res["ok"] and len(res["etapas"]) == 1
+
+
+def test_fator_de_espera_reduz_o_tempo(tmp_path, monkeypatch):
+    dormiu = []
+    monkeypatch.setattr(ag.time, "sleep", lambda s: dormiu.append(s))
+    ag.executar_acoes([{"action": "wait", "duration": 6}], tmp_path, Falso(), fator_espera=0.5)
+    assert dormiu == [3.0]

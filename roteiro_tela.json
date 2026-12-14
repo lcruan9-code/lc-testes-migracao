@@ -1,0 +1,1261 @@
+{
+ "produto": {
+  "salva": true,
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     64,
+     192
+    ],
+    "action_summary": "Abre Produto"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     400,
+     326
+    ],
+    "action_summary": "Aba Pesquisar"
+   },
+   {
+    "action": "triple_click",
+    "coordinate": [
+     710,
+     596
+    ],
+    "action_summary": "Campo de pesquisa"
+   },
+   {
+    "action": "type",
+    "text": "{id}"
+   },
+   {
+    "action": "key",
+    "text": "Return"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     800,
+     369
+    ],
+    "action_summary": "Carrega o produto"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1040,
+     629
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     926,
+     484
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     944,
+     629
+    ],
+    "action_summary": "Sair de Produto"
+   }
+  ]
+ },
+ "fornecedor": {
+  "salva": true,
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     265,
+     11
+    ],
+    "action_summary": "Menu Cadastros"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     300,
+     412
+    ],
+    "action_summary": "Abre Fornecedor"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     730,
+     574
+    ],
+    "action_summary": "Campo de pesquisa"
+   },
+   {
+    "action": "type",
+    "text": "{id}"
+   },
+   {
+    "action": "key",
+    "text": "Return"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     560,
+     376
+    ],
+    "action_summary": "Carrega o fornecedor"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1040,
+     618
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     926,
+     484
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     945,
+     618
+    ],
+    "action_summary": "Sair de Fornecedor"
+   }
+  ]
+ },
+ "cliente": {
+  "salva": true,
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     62,
+     155
+    ],
+    "action_summary": "Abre Cliente"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     714,
+     589
+    ],
+    "action_summary": "Campo de pesquisa"
+   },
+   {
+    "action": "type",
+    "text": "{id}"
+   },
+   {
+    "action": "key",
+    "text": "Return"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     640,
+     389
+    ],
+    "action_summary": "Carrega o cliente"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1047,
+     632
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     924,
+     484
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     945,
+     632
+    ],
+    "action_summary": "Sair de Cliente"
+   }
+  ]
+ },
+ "receber": {
+  "salva": false,
+  "conferir": "conferir_titulos.py",
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     83,
+     301
+    ],
+    "action_summary": "Abre a tela de titulos"
+   },
+   {
+    "action": "wait",
+    "duration": 5
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     300,
+     152
+    ],
+    "action_summary": "Duplo clique no 1o titulo (abre Detalhamento)"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     918,
+     610
+    ],
+    "action_summary": "Sair do Detalhamento (sem salvar)"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1400,
+     730
+    ],
+    "action_summary": "Botao Pesquisar (abre o dialogo)"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     900,
+     582
+    ],
+    "action_summary": "Pesquisar no dialogo, sem filtros"
+   },
+   {
+    "action": "wait",
+    "duration": 4
+   },
+   {
+    "action": "zoom",
+    "region": [
+     0,
+     30,
+     1456,
+     160
+    ],
+    "scale": 0.9
+   },
+   {
+    "action": "zoom",
+    "region": [
+     1250,
+     675,
+     1456,
+     700
+    ],
+    "scale": 0.3
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     1398,
+     758
+    ],
+    "action_summary": "Sair da tela"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     932,
+     484
+    ],
+    "action_summary": "Confirma sair"
+   }
+  ]
+ },
+ "pagar": {
+  "salva": false,
+  "conferir": "conferir_titulos.py",
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     83,
+     338
+    ],
+    "action_summary": "Abre a tela de titulos"
+   },
+   {
+    "action": "wait",
+    "duration": 5
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     300,
+     132
+    ],
+    "action_summary": "Duplo clique no 1o titulo (abre Detalhamento)"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     822,
+     604
+    ],
+    "action_summary": "Sair do Detalhamento (sem salvar)"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1400,
+     728
+    ],
+    "action_summary": "Botao Pesquisar (abre o dialogo)"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     994,
+     569
+    ],
+    "action_summary": "Pesquisar no dialogo, sem filtros"
+   },
+   {
+    "action": "wait",
+    "duration": 4
+   },
+   {
+    "action": "zoom",
+    "region": [
+     0,
+     30,
+     1456,
+     160
+    ],
+    "scale": 0.9
+   },
+   {
+    "action": "zoom",
+    "region": [
+     1250,
+     675,
+     1456,
+     700
+    ],
+    "scale": 0.3
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     1398,
+     758
+    ],
+    "action_summary": "Sair da tela"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     932,
+     484
+    ],
+    "action_summary": "Confirma sair"
+   }
+  ]
+ },
+ "_login": {
+  "descricao": "Reabrir o LC (javaw PI.jar) com o banco ja pronto. Login ADMIN (dropdown) + senha de teste; depois a tela de Registro Mensal: Sair (ESC).",
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     842,
+     332
+    ],
+    "action_summary": "Abre o dropdown de Login"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     720,
+     371
+    ],
+    "action_summary": "Seleciona ADMIN"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     842,
+     382
+    ],
+    "action_summary": "Foca o campo Senha"
+   },
+   {
+    "action": "type",
+    "text": "{senha}",
+    "action_summary": "Digita a senha de teste"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     842,
+     426
+    ],
+    "action_summary": "Clica em Entrar"
+   },
+   {
+    "action": "wait",
+    "duration": 6
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     728,
+     479
+    ],
+    "action_summary": "Sair (ESC) da tela de Registro Mensal"
+   },
+   {
+    "action": "wait",
+    "duration": 5
+   }
+  ]
+ },
+ "categoria": {
+  "salva": true,
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     265,
+     11
+    ],
+    "action_summary": "Menu Cadastros"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     309,
+     176
+    ],
+    "action_summary": "Abre Categoria/Subcategoria"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     728,
+     564
+    ],
+    "action_summary": "Campo de pesquisa"
+   },
+   {
+    "action": "type",
+    "text": "{id}"
+   },
+   {
+    "action": "key",
+    "text": "Return"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     500,
+     287
+    ],
+    "action_summary": "Carrega o registro"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1033,
+     607
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "zoom",
+    "region": [
+     480,
+     270,
+     980,
+     440
+    ],
+    "scale": 0.3
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     925,
+     483
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     938,
+     607
+    ],
+    "action_summary": "Sair"
+   }
+  ]
+ },
+ "subcategoria": {
+  "salva": true,
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     265,
+     11
+    ],
+    "action_summary": "Menu Cadastros"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     309,
+     176
+    ],
+    "action_summary": "Abre Categoria/Subcategoria"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     468,
+     182
+    ],
+    "action_summary": "Aba Subcategoria"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     728,
+     564
+    ],
+    "action_summary": "Campo de pesquisa"
+   },
+   {
+    "action": "type",
+    "text": "{id}"
+   },
+   {
+    "action": "key",
+    "text": "Return"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     500,
+     287
+    ],
+    "action_summary": "Carrega o registro"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1033,
+     607
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "zoom",
+    "region": [
+     480,
+     270,
+     980,
+     440
+    ],
+    "scale": 0.3
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     925,
+     483
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     938,
+     607
+    ],
+    "action_summary": "Sair"
+   }
+  ],
+  "obs": "O Salvar zera subcategoria.id_categoria (comportamento da tela; o padrao do LC tem 1). Restaurar depois: update subcategoria set id_categoria=<dump>."
+ },
+ "grupotributacao": {
+  "salva": true,
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     265,
+     11
+    ],
+    "action_summary": "Menu Cadastros"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     267,
+     341
+    ],
+    "action_summary": "Submenu Fiscal"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     479,
+     340
+    ],
+    "action_summary": "Abre Grupo de Tributacao - Saida"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     728,
+     567
+    ],
+    "action_summary": "Campo de pesquisa"
+   },
+   {
+    "action": "type",
+    "text": "{id}"
+   },
+   {
+    "action": "key",
+    "text": "Return"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     500,
+     313
+    ],
+    "action_summary": "Carrega o registro"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1033,
+     612
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "zoom",
+    "region": [
+     480,
+     270,
+     980,
+     440
+    ],
+    "scale": 0.3
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     925,
+     483
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     938,
+     612
+    ],
+    "action_summary": "Sair"
+   }
+  ],
+  "obs": "Grupo 1 'GRUPO PADRAO' e padrao do LC (genero vazio: a tela barra com 'Selecione a genero'): fora do teste. NCM/CEST duplicados com codigo 00000000 sao trocados pelo padrao (id 1) ao salvar."
+ },
+ "fabricante": {
+  "salva": true,
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     265,
+     11
+    ],
+    "action_summary": "Menu Cadastros"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     280,
+     365
+    ],
+    "action_summary": "Abre Fabricante"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     728,
+     563
+    ],
+    "action_summary": "Campo de pesquisa"
+   },
+   {
+    "action": "type",
+    "text": "{id}"
+   },
+   {
+    "action": "key",
+    "text": "Return"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     500,
+     262
+    ],
+    "action_summary": "Carrega o registro"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1033,
+     607
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "zoom",
+    "region": [
+     480,
+     270,
+     980,
+     440
+    ],
+    "scale": 0.3
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     925,
+     483
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     938,
+     607
+    ],
+    "action_summary": "Sair"
+   }
+  ]
+ },
+ "cst": {
+  "salva": true,
+  "obs": "A tela ja lista todos os CST; abre a 1a linha (CST 00). Sem {id}.",
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     265,
+     11
+    ],
+    "action_summary": "Menu Cadastros"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     267,
+     341
+    ],
+    "action_summary": "Submenu Fiscal"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     409,
+     433
+    ],
+    "action_summary": "Abre a tela"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     500,
+     288
+    ],
+    "action_summary": "Carrega o 1o CST"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1033,
+     603
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "zoom",
+    "region": [
+     480,
+     270,
+     980,
+     440
+    ],
+    "scale": 0.3
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     925,
+     483
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     924,
+     602
+    ],
+    "action_summary": "Sair"
+   }
+  ]
+ },
+ "cest": {
+  "salva": true,
+  "obs": "Pesquisa por CODIGO do CEST ({id} = codigo). Sem descricao a tela barra: 'Preencha a descricao'.",
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     265,
+     11
+    ],
+    "action_summary": "Menu Cadastros"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     267,
+     341
+    ],
+    "action_summary": "Submenu Fiscal"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     412,
+     457
+    ],
+    "action_summary": "Abre a tela"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     728,
+     562
+    ],
+    "action_summary": "Campo de pesquisa"
+   },
+   {
+    "action": "type",
+    "text": "{id}"
+   },
+   {
+    "action": "key",
+    "text": "Return"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     500,
+     383
+    ],
+    "action_summary": "Carrega o registro"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1033,
+     603
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "zoom",
+    "region": [
+     480,
+     270,
+     980,
+     440
+    ],
+    "scale": 0.3
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     925,
+     483
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     938,
+     603
+    ],
+    "action_summary": "Sair"
+   }
+  ]
+ },
+ "ncm": {
+  "salva": true,
+  "obs": "Pesquisa por CODIGO do NCM ({id} = codigo).",
+  "sequencia": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     265,
+     11
+    ],
+    "action_summary": "Menu Cadastros"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     267,
+     341
+    ],
+    "action_summary": "Submenu Fiscal"
+   },
+   {
+    "action": "wait",
+    "duration": 1
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     412,
+     505
+    ],
+    "action_summary": "Abre a tela"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     728,
+     545
+    ],
+    "action_summary": "Campo de pesquisa"
+   },
+   {
+    "action": "type",
+    "text": "{id}"
+   },
+   {
+    "action": "key",
+    "text": "Return"
+   },
+   {
+    "action": "wait",
+    "duration": 3
+   },
+   {
+    "action": "double_click",
+    "coordinate": [
+     500,
+     305
+    ],
+    "action_summary": "Carrega o registro"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     1028,
+     590
+    ],
+    "action_summary": "Salvar sem alterar"
+   },
+   {
+    "action": "wait",
+    "duration": 2
+   },
+   {
+    "action": "zoom",
+    "region": [
+     480,
+     270,
+     980,
+     440
+    ],
+    "scale": 0.3
+   }
+  ],
+  "fechar": [
+   {
+    "action": "left_click",
+    "coordinate": [
+     925,
+     483
+    ],
+    "action_summary": "OK do dialogo"
+   },
+   {
+    "action": "left_click",
+    "coordinate": [
+     920,
+     590
+    ],
+    "action_summary": "Sair"
+   }
+  ]
+ }
+}
