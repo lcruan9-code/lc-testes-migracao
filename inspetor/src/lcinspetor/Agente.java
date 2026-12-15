@@ -40,7 +40,7 @@ import javax.swing.text.JTextComponent;
  * Campos de senha (JPasswordField) nunca tem o conteudo exposto.
  */
 public final class Agente {
-    static final int VERSAO = 1;
+    static final int VERSAO = 2;
     static final int MAX_TEXTO = 400;
     static final int MAX_LINHAS_AMOSTRA = 5;
     static final int MAX_PROFUNDIDADE = 60;
@@ -281,6 +281,7 @@ public final class Agente {
     static void tabela(StringBuilder sb, JTable t) {
         TableModel m = t.getModel();
         sb.append(",\"linhas\":").append(t.getRowCount());
+        sb.append(",\"altura_linha\":").append(t.getRowHeight());
         sb.append(",\"linha_selecionada\":").append(t.getSelectedRow());
         sb.append(",\"colunas\":[");
         for (int i = 0; i < t.getColumnCount(); i++) {

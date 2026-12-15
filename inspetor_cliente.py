@@ -127,9 +127,38 @@ def _casa(jan: dict, c: dict, sel: dict) -> bool:
     return c.get("visivel", False)
 
 
+ENTRADAS = {"campo", "senha", "texto_longo", "combo", "tabela", "lista", "marcador"}
+
+
+def _perto_do_rotulo(rot: dict, c: dict) -> float | None:
+    """Distancia de um campo ao rotulo: a direita na mesma linha ou logo abaixo. None = nao relacionado."""
+    if not all(k in c for k in ("x", "y", "w", "h")) or not all(k in rot for k in ("x", "y", "w", "h")):
+        return None
+    cy_r, cy_c = rot["y"] + rot["h"] / 2, c["y"] + c["h"] / 2
+    if abs(cy_r - cy_c) <= max(rot["h"], c["h"]) / 2 and c["x"] >= rot["x"] + rot["w"] - 2:
+        return c["x"] - (rot["x"] + rot["w"])  # mesma linha, a direita
+    sobrepoe = c["x"] < rot["x"] + rot["w"] and rot["x"] < c["x"] + c["w"]
+    if sobrepoe and c["y"] >= rot["y"] + rot["h"] - 2:
+        return 1000 + c["y"] - (rot["y"] + rot["h"])  # abaixo (preferencia menor que a direita)
+    return None
+
+
 def localizar(arvore: dict, sel: dict) -> list[tuple[dict, dict]]:
-    """Todos os componentes visiveis que casam com o seletor, na ordem da arvore."""
-    return [(j, c) for j, c in elementos(arvore) if _casa(j, c, sel)]
+    """Todos os componentes visiveis que casam com o seletor, na ordem da arvore.
+    Com 'rotulo': o componente de entrada mais proximo do rotulo com esse texto (no maximo 1)."""
+    if "rotulo" not in sel and "rotulo_contem" not in sel:
+        return [(j, c) for j, c in elementos(arvore) if _casa(j, c, sel)]
+    resto = {k: v for k, v in sel.items() if k not in ("rotulo", "rotulo_contem")}
+    texto = {"texto": sel["rotulo"]} if "rotulo" in sel else {"texto_contem": sel["rotulo_contem"]}
+    rotulos = localizar(arvore, {**{k: v for k, v in resto.items() if k in ("janela", "so_janela_ativa")},
+                                 "tipo": "rotulo", **texto})
+    if len(rotulos) != 1:
+        return []
+    jr, rot = rotulos[0]
+    cands = [(j, c) for j, c in elementos(arvore)
+             if j is jr and c.get("tipo") in ENTRADAS and _casa(j, c, resto)]
+    dist = [(d, j, c) for j, c in cands if (d := _perto_do_rotulo(rot, c)) is not None]
+    return [min(dist, key=lambda t: t[0])[1:]] if dist else []
 
 
 def localizar_um(arvore: dict, sel: dict) -> tuple[dict, dict]:
@@ -143,6 +172,25 @@ def localizar_um(arvore: dict, sel: dict) -> tuple[dict, dict]:
     if len(achados) != 1:
         raise ErroInspetor(f"seletor {sel} achou {len(achados)} elementos (esperado 1)")
     return achados[0]
+
+
+def aba(arvore: dict, sel: dict, texto: str) -> dict:
+    """A aba (com limites na tela) de nome `texto` num JTabbedPane que casa com o seletor."""
+    achadas = [a for _, c in localizar(arvore, {**sel, "tipo": "abas"}) for a in c.get("abas", [])
+               if normalizar(a.get("texto")) == normalizar(texto)]
+    if len(achadas) != 1:
+        raise ErroInspetor(f"aba {texto!r} achada {len(achadas)} vez(es) (esperado 1)")
+    if not achadas[0].get("habilitado", True):
+        raise ErroInspetor(f"aba {texto!r} desabilitada")
+    return achadas[0]
+
+
+def centro_linha(tabela: dict, linha: int) -> tuple[int, int]:
+    """Centro da linha `linha` (0 = primeira) de uma tabela; erro se a linha nao existe."""
+    if linha >= tabela.get("linhas", 0):
+        raise ErroInspetor(f"tabela tem {tabela.get('linhas', 0)} linha(s); linha {linha} nao existe")
+    alt = tabela.get("altura_linha") or 20
+    return (tabela["x"] + min(tabela["w"], 300) // 2, tabela["y"] + alt * linha + alt // 2)
 
 
 def centro(c: dict) -> tuple[int, int]:

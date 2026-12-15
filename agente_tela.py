@@ -29,7 +29,8 @@ TECLAS = {"return": "enter", "backspace": "backspace", "escape": "esc", "delete"
           "home": "home", "end": "end", "page_up": "pageup", "page_down": "pagedown"}
 ACOES = {"left_click", "double_click", "triple_click", "right_click", "type", "key", "wait",
          "zoom", "screenshot", "scroll", "mouse_move",
-         "inspecionar", "esperar_elemento", "clicar_elemento"}  # semanticas (lc-inspetor)
+         "inspecionar", "esperar_elemento", "clicar_elemento", "clicar_aba", "clicar_linha",
+         "digitar_em"}  # semanticas (lc-inspetor)
 INSPETOR_JAR = Path(__file__).with_name("inspetor") / "lc-inspetor.jar"
 MAX_ESPERA = 30
 FOCO_TENTATIVAS = 12
@@ -99,6 +100,20 @@ def esperar_elemento(sel: dict, inspetor, timeout: float, intervalo: float = 0.5
         time.sleep(intervalo)
 
 
+def alvo_semantico(a: dict, arvore: dict) -> tuple[int, int]:
+    """Ponto de clique de uma acao semantica; elemento ausente/ambiguo vira ErroAgente."""
+    try:
+        if a["action"] == "clicar_aba":
+            ab = insp.aba(arvore, a.get("seletor", {}), a["aba"])
+            return (ab["x"] + ab["w"] // 2, ab["y"] + ab["h"] // 2)
+        _, c = insp.localizar_um(arvore, a["seletor"])
+        if a["action"] == "clicar_linha":
+            return insp.centro_linha(c, int(a.get("linha", 0)))
+        return insp.centro(c)
+    except (insp.ErroInspetor, KeyError) as e:
+        raise ErroAgente(f"{a['action']}: {e}") from e
+
+
 def executar_acoes(acoes: list[dict], saida: Path, driver, senha: str | None = None,
                    prefixo: str = "", fator_espera: float = 1.0, inspetor=insp.consultar) -> list[str]:
     """Executa as acoes e devolve os nomes dos arquivos gerados (imagens e arvores)."""
@@ -127,13 +142,13 @@ def executar_acoes(acoes: list[dict], saida: Path, driver, senha: str | None = N
             imagens.append(nome)
         elif tipo == "esperar_elemento":
             esperar_elemento(a["seletor"], inspetor, min(float(a.get("timeout", 10)), MAX_ESPERA))
-        elif tipo == "clicar_elemento":  # localiza pela arvore e clica no centro (pixels reais)
-            try:
-                _, c = insp.localizar_um(inspetor(), a["seletor"])
-                x, y = insp.centro(c)
-            except insp.ErroInspetor as e:
-                raise ErroAgente(str(e)) from e
-            driver.clicar(x, y, 2 if a.get("duplo") else 1, "left")
+        elif tipo in ("clicar_elemento", "clicar_aba", "clicar_linha", "digitar_em"):
+            x, y = alvo_semantico(a, inspetor())  # pixels reais lidos da arvore viva
+            if tipo == "digitar_em":
+                driver.clicar(x, y, 3, "left")  # seleciona o conteudo para substituir
+                driver.digitar(preparar_texto(a["texto"], senha))
+            else:
+                driver.clicar(x, y, 2 if a.get("duplo") else 1, "left")
         elif tipo == "scroll":
             x, y = escalar(a["coordinate"], tela)
             sinal = 1 if a.get("scroll_direction") == "up" else -1

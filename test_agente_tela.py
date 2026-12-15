@@ -135,3 +135,43 @@ def test_elemento_ausente_para_sem_adivinhar(tmp_path, monkeypatch):
         ag.executar_acoes([{"action": "esperar_elemento", "timeout": 0,
                             "seletor": {"tipo": "botao", "texto": "Excluir"}}], tmp_path, d, inspetor=lambda: ARVORE)
     assert d.log == []  # nenhum clique as cegas
+
+
+FORM = {"ok": True, "janelas": [{"titulo": "PRODUTO / X", "base": "javax.swing.JDialog", "ativa": True,
+        "raiz": {"id": "w0", "base": "javax.swing.JDialog", "visivel": True, "filhos": [
+            {"id": "a", "base": "javax.swing.JLabel", "texto": "Nome:", "visivel": True, "x": 10, "y": 100, "w": 50, "h": 20},
+            {"id": "b", "base": "javax.swing.JTextField", "texto": "", "visivel": True, "x": 70, "y": 98, "w": 200, "h": 24},
+            {"id": "c", "base": "javax.swing.JLabel", "texto": "Codigo:", "visivel": True, "x": 10, "y": 140, "w": 50, "h": 20},
+            {"id": "d", "base": "javax.swing.JTextField", "texto": "", "visivel": True, "x": 70, "y": 138, "w": 200, "h": 24},
+            {"id": "e", "base": "javax.swing.JTabbedPane", "visivel": True, "x": 0, "y": 200, "w": 400, "h": 300,
+             "abas": [{"texto": "Pesquisar", "x": 5, "y": 200, "w": 60, "h": 20},
+                      {"texto": "Precos", "x": 70, "y": 200, "w": 50, "h": 20, "habilitado": False}]},
+            {"id": "f", "base": "javax.swing.JTable", "visivel": True, "x": 0, "y": 240, "w": 800, "h": 400,
+             "linhas": 3, "altura_linha": 20}]}}]}
+
+
+def test_digitar_em_campo_achado_pelo_rotulo(tmp_path):
+    d = Falso()
+    ag.executar_acoes([{"action": "digitar_em", "seletor": {"rotulo": "codigo:"}, "texto": "123"}],
+                      tmp_path, d, inspetor=lambda: json.loads(json.dumps(FORM)))
+    assert d.log == [("clicar", 170, 150, 3, "left"), ("digitar", "123")]
+
+
+def test_clicar_aba_e_linha(tmp_path):
+    d = Falso()
+    f = lambda: json.loads(json.dumps(FORM))
+    ag.executar_acoes([{"action": "clicar_aba", "seletor": {"janela": "produto"}, "aba": "pesquisar"},
+                       {"action": "clicar_linha", "seletor": {"tipo": "tabela"}, "linha": 1, "duplo": True}],
+                      tmp_path, d, inspetor=f)
+    assert d.log == [("clicar", 35, 210, 1, "left"), ("clicar", 150, 270, 2, "left")]
+    with pytest.raises(ag.ErroAgente, match="desabilitada"):
+        ag.executar_acoes([{"action": "clicar_aba", "aba": "Precos"}], tmp_path, d, inspetor=f)
+    with pytest.raises(ag.ErroAgente, match="nao existe"):
+        ag.executar_acoes([{"action": "clicar_linha", "seletor": {"tipo": "tabela"}, "linha": 3}], tmp_path, d, inspetor=f)
+
+
+def test_rotulo_contem(tmp_path):
+    d = Falso()
+    ag.executar_acoes([{"action": "digitar_em", "seletor": {"rotulo_contem": "nome"}, "texto": "x"}],
+                      tmp_path, d, inspetor=lambda: json.loads(json.dumps(FORM)))
+    assert d.log[0] == ("clicar", 170, 110, 3, "left")
