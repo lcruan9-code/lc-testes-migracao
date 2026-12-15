@@ -22,6 +22,9 @@ class Regra:
     check: Check
 
 
+from gtin_lc import motivo_recusa as motivo_gtin_lc  # noqa: E402  (regra identica a do LC)
+
+
 def gtin_ok(s: str) -> bool:
     if not s.isdigit() or len(s) not in (8, 12, 13, 14):
         return False
@@ -107,7 +110,7 @@ REGRAS: list[Regra] = [
     Regra('R04', 'BLOQUEIA', 'Escolha uma categoria', _fk('categoria', 'id_categoria')),
     Regra('R05', 'BLOQUEIA', 'Escolha uma subcategoria', _fk('subcategoria', 'id_subcategoria')),
     Regra('R06', 'BLOQUEIA', 'Codigo de barras (Gtin) invalido',
-          lambda p, c: None if _vazio(p['codigo_barras']) or gtin_ok(p['codigo_barras']) else f"GTIN invalido: {p['codigo_barras']}"),
+          lambda p, c: None if (m := motivo_gtin_lc(p['codigo_barras'])) is None else f"GTIN {p['codigo_barras']}: {m}"),
     Regra('R07', 'BLOQUEIA', 'Escolha a origem do produto',
           lambda p, c: None if str(p['origem_produto']) in set('012345678') and p['origem_produto'] != '' else f"origem={p['origem_produto']!r}"),
     Regra('R08', 'BLOQUEIA', 'Escolha o NCM para este produto', _fk('ncm', 'id_ncm')),
