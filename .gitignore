@@ -21,3 +21,7 @@ vm_depois.ps1
 # python
 __pycache__/
 .pytest_cache/
+
+# inspetor: jar gerado por inspetor/build.sh
+inspetor/lc-inspetor.jar
+inspetor/build/

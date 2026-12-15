@@ -20,13 +20,17 @@ import time
 import traceback
 from pathlib import Path
 
+import inspetor_cliente as insp
+
 QUADRO = (1456, 819)  # quadro de coordenadas dos roteiros
 LC_DIR = Path(r"C:\LC sistemas - Softhouse")
 TECLAS = {"return": "enter", "backspace": "backspace", "escape": "esc", "delete": "delete",
           "tab": "tab", "space": "space", "up": "up", "down": "down", "left": "left", "right": "right",
           "home": "home", "end": "end", "page_up": "pageup", "page_down": "pagedown"}
 ACOES = {"left_click", "double_click", "triple_click", "right_click", "type", "key", "wait",
-         "zoom", "screenshot", "scroll", "mouse_move"}
+         "zoom", "screenshot", "scroll", "mouse_move",
+         "inspecionar", "esperar_elemento", "clicar_elemento"}  # semanticas (lc-inspetor)
+INSPETOR_JAR = Path(__file__).with_name("inspetor") / "lc-inspetor.jar"
 MAX_ESPERA = 30
 FOCO_TENTATIVAS = 12
 
@@ -81,9 +85,23 @@ class DriverPyAutoGUI:
         self.g.screenshot(str(caminho), region=regiao) if regiao else self.g.screenshot(str(caminho))
 
 
+def esperar_elemento(sel: dict, inspetor, timeout: float, intervalo: float = 0.5) -> tuple[dict, dict]:
+    """Espera ate um unico elemento casar com o seletor; sem isso, erro (nao adivinha)."""
+    limite = time.monotonic() + timeout
+    ultimo = ""
+    while True:
+        try:
+            return insp.localizar_um(inspetor(), sel)
+        except insp.ErroInspetor as e:
+            ultimo = str(e)
+        if time.monotonic() >= limite:
+            raise ErroAgente(f"elemento nao apareceu em {timeout:.0f}s: {ultimo}")
+        time.sleep(intervalo)
+
+
 def executar_acoes(acoes: list[dict], saida: Path, driver, senha: str | None = None,
-                   prefixo: str = "", fator_espera: float = 1.0) -> list[str]:
-    """Executa as acoes e devolve os nomes dos arquivos de imagem gerados."""
+                   prefixo: str = "", fator_espera: float = 1.0, inspetor=insp.consultar) -> list[str]:
+    """Executa as acoes e devolve os nomes dos arquivos gerados (imagens e arvores)."""
     saida.mkdir(parents=True, exist_ok=True)
     tela = driver.tela()
     imagens: list[str] = []
@@ -103,6 +121,19 @@ def executar_acoes(acoes: list[dict], saida: Path, driver, senha: str | None = N
             reg = escalar_regiao(a["region"], tela) if tipo == "zoom" and a.get("region") else None
             driver.foto(reg, saida / nome)
             imagens.append(nome)
+        elif tipo == "inspecionar":
+            nome = f"{prefixo}{len(imagens) + 1:02d}_arvore.json"
+            (saida / nome).write_text(json.dumps(inspetor(), ensure_ascii=False), encoding="utf-8")
+            imagens.append(nome)
+        elif tipo == "esperar_elemento":
+            esperar_elemento(a["seletor"], inspetor, min(float(a.get("timeout", 10)), MAX_ESPERA))
+        elif tipo == "clicar_elemento":  # localiza pela arvore e clica no centro (pixels reais)
+            try:
+                _, c = insp.localizar_um(inspetor(), a["seletor"])
+                x, y = insp.centro(c)
+            except insp.ErroInspetor as e:
+                raise ErroAgente(str(e)) from e
+            driver.clicar(x, y, 2 if a.get("duplo") else 1, "left")
         elif tipo == "scroll":
             x, y = escalar(a["coordinate"], tela)
             sinal = 1 if a.get("scroll_direction") == "up" else -1
@@ -123,10 +154,13 @@ def op_lc(op: str, estado: Path) -> str:
     if op == "abrir":
         if pidf.exists():  # evita duas instancias: fecha a anterior aberta por este agente
             op_lc("fechar", estado)
-        p = subprocess.Popen([str(LC_DIR / "java" / "bin" / "javaw.exe"), "-jar", "-Xms512m", "PI.jar"], cwd=str(LC_DIR))
+        cmd = [str(LC_DIR / "java" / "bin" / "javaw.exe")]
+        if INSPETOR_JAR.exists():  # inspetor somente leitura, escuta so em 127.0.0.1
+            cmd.append(f"-javaagent:{INSPETOR_JAR}={insp.PORTA}")
+        p = subprocess.Popen(cmd + ["-jar", "-Xms512m", "PI.jar"], cwd=str(LC_DIR))
         pidf.write_text(str(p.pid))
         time.sleep(12)
-        return f"LC aberto (pid {p.pid})"
+        return f"LC aberto (pid {p.pid}{', com inspetor' if INSPETOR_JAR.exists() else ''})"
     if op == "fechar":
         if not pidf.exists():
             return "LC nao foi aberto por este agente; nada fechado"

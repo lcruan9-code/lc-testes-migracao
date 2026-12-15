@@ -102,3 +102,36 @@ def test_fator_de_espera_reduz_o_tempo(tmp_path, monkeypatch):
     monkeypatch.setattr(ag.time, "sleep", lambda s: dormiu.append(s))
     ag.executar_acoes([{"action": "wait", "duration": 6}], tmp_path, Falso(), fator_espera=0.5)
     assert dormiu == [3.0]
+
+
+# ---- acoes semanticas (lc-inspetor) ----
+ARVORE = {"ok": True, "janelas": [{"titulo": "PRODUTO / X", "base": "javax.swing.JDialog", "ativa": True,
+          "raiz": {"id": "w0", "base": "javax.swing.JDialog", "visivel": True, "filhos": [
+              {"id": "w0/0", "base": "javax.swing.JButton", "texto": " Salvar", "visivel": True,
+               "habilitado": True, "x": 1300, "y": 800, "w": 120, "h": 30}]}}]}
+
+
+def test_clicar_elemento_usa_limites_reais_sem_escalar(tmp_path):
+    d = Falso((2912, 1638))  # tela real diferente do quadro: a posicao do inspetor ja e real
+    ag.executar_acoes([{"action": "clicar_elemento", "seletor": {"tipo": "botao", "texto": "salvar"}}],
+                      tmp_path, d, inspetor=lambda: json.loads(json.dumps(ARVORE)))
+    assert d.log == [("clicar", 1360, 815, 1, "left")]
+
+
+def test_inspecionar_grava_arvore(tmp_path):
+    imgs = ag.executar_acoes([{"action": "inspecionar"}], tmp_path, Falso(), prefixo="03_",
+                             inspetor=lambda: ARVORE)
+    assert imgs == ["03_01_arvore.json"]
+    assert json.loads((tmp_path / imgs[0]).read_text(encoding="utf-8"))["janelas"][0]["titulo"] == "PRODUTO / X"
+
+
+def test_elemento_ausente_para_sem_adivinhar(tmp_path, monkeypatch):
+    monkeypatch.setattr(ag.time, "sleep", lambda s: None)
+    d = Falso()
+    with pytest.raises(ag.ErroAgente, match="achou 0"):
+        ag.executar_acoes([{"action": "clicar_elemento", "seletor": {"tipo": "botao", "texto": "Excluir"}}],
+                          tmp_path, d, inspetor=lambda: ARVORE)
+    with pytest.raises(ag.ErroAgente, match="nao apareceu"):
+        ag.executar_acoes([{"action": "esperar_elemento", "timeout": 0,
+                            "seletor": {"tipo": "botao", "texto": "Excluir"}}], tmp_path, d, inspetor=lambda: ARVORE)
+    assert d.log == []  # nenhum clique as cegas
