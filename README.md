@@ -61,3 +61,10 @@ Uma VM Hyper-V (`criar_vm_teste.ps1`, `preparar_maquina_teste.ps1`) roda o LC, o
 - `R..` produto (`regras_produto.py`): R10-R12 preços zerados BLOQUEIA; R27 custo > venda CONFIRMA (diálogo "deseja prosseguir?").
 - `Q..` qualidade (NCM genérico, barras, espaços, inativos); `C..`/`F..`/`T..` cliente, fornecedor e títulos (`regras_cadastros.py`); `K01` CEST sem descrição BLOQUEIA, `K02` NCM sem descrição BAIXA.
 - Severidades: BLOQUEIA (a tela não salva), CONFIRMA (pede confirmação), MEDIA, BAIXA.
+
+## Evolução: testador autônomo (em andamento)
+Diagnóstico, arquitetura e plano: [`docs/evolucao/01-diagnostico-arquitetura-plano.md`](docs/evolucao/01-diagnostico-arquitetura-plano.md).
+- `inspetor/` — agente Java (`-javaagent`, somente leitura, 127.0.0.1) que expõe a árvore Swing do LC; gere o jar com `bash inspetor/build.sh` (JDK 9+) e copie para `testes-migracao/inspetor/` na VM.
+- Ações semânticas no agente: `inspecionar`, `esperar_elemento`, `clicar_elemento` (seletor por tipo/texto/janela; ambíguo ou ausente = erro).
+- Modo aprendizado: `python aprender.py rodar planos/<plano>.json`, `identificar <arvore.json>`, `resumo`, `nomear`, `aprovar`. Base em `conhecimento/` (só estrutura, sem dados de clientes); evidências em `vm_resultados/` (fora do git).
+- Host da VM: variável `LC_VM_HOST` (ex.: `mig@172.19.209.120`).

@@ -1,6 +1,6 @@
 #!/bin/bash
 # vm_job.sh <job.json> <id> : envia o job para a fila da VM, aguarda e baixa o resultado em vm_resultados/<id>
-O="-i $HOME/.ssh/lc_vm -o BatchMode=yes"; H=mig@172.23.9.152; ID=$2
+O="-i $HOME/.ssh/lc_vm -o BatchMode=yes"; H=${LC_VM_HOST:-mig@172.19.209.120}; ID=$2  # IP da Default Switch muda a cada boot
 Q='2>&1 | grep -v -i "post-quantum\|store now\|server may"'
 scp -q $O "$1" "$H:C:/fila_tela/pendente/$ID.tmp" 2>/dev/null
 ssh $O $H "powershell -NoProfile -Command \"Rename-Item 'C:\\fila_tela\\pendente\\$ID.tmp' '$ID.json'\"" 2>/dev/null

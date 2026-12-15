@@ -3,13 +3,14 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import time
 from pathlib import Path
 
 AQUI = Path(__file__).parent
-H = "mig@172.23.9.152"
+H = os.environ.get("LC_VM_HOST", "mig@172.19.209.120")  # IP da Default Switch muda a cada boot
 SSH = ["ssh", "-i", str(Path.home() / ".ssh" / "lc_vm"), "-o", "BatchMode=yes", H]
 SCP = ["scp", "-q", "-i", str(Path.home() / ".ssh" / "lc_vm"), "-o", "BatchMode=yes"]
 PY = r"C:\Program Files\Python312\python.exe"
