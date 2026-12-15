@@ -1,0 +1,36 @@
+{
+ "acao": {
+  "aba": "Adicionais",
+  "seletor": {
+   "janela": "produto"
+  },
+  "tipo": "clicar_aba"
+ },
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-705b4a3132"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Produto: aba Adicionais",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "estado_origem": "est-39b408d53a",
+ "evidencias": [
+  "vm_resultados\\apr-produto_abas-20261215-090024\\06_01_arvore.json"
+ ],
+ "id": "acao-2cab730cd6",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-8cd96f5f1c",
+  "id": "tela-705b4a3132"
+ },
+ "sessoes": [
+  "apr-produto_abas-20261215-090024"
+ ],
+ "tela_origem": "tela-705b4a3132",
+ "tipo": "acao",
+ "versao": 1
+}

@@ -1,0 +1,63 @@
+{
+ "acao": {
+  "seletor": {
+   "so_janela_ativa": true,
+   "texto": "Produto",
+   "tipo": "botao"
+  },
+  "tipo": "clicar"
+ },
+ "atualizado_em": "2026-12-15T09:16:46",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-705b4a3132",
+  "tela-a550b8c189"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Abrir Produto pelo botao lateral",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "estado_origem": "est-0909f36a38",
+ "evidencias": [
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090458\\05_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090542\\05_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090626\\05_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090710\\05_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090754\\05_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090838\\05_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090945\\05_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091029\\05_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091113\\05_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091157\\05_01_arvore.json"
+ ],
+ "id": "acao-d4fda629d4",
+ "observacoes": 17,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-39b408d53a",
+  "id": "tela-705b4a3132"
+ },
+ "sessoes": [
+  "apr-navegar_produto-20261215-081325",
+  "apr-navegar_produto-20261215-081457",
+  "apr-navegar_produto-20261215-081539",
+  "apr-produto_abas-20261215-090024",
+  "apr-produto_pesquisar_salvar-20261215-090115",
+  "apr-produto_pesquisar_salvar-20261215-090250",
+  "apr-produto_pesquisar_salvar-20261215-090333",
+  "apr-produto_pesquisar_salvar-20261215-090458",
+  "apr-produto_pesquisar_salvar-20261215-090542",
+  "apr-produto_pesquisar_salvar-20261215-090626",
+  "apr-produto_pesquisar_salvar-20261215-090710",
+  "apr-produto_pesquisar_salvar-20261215-090754",
+  "apr-produto_pesquisar_salvar-20261215-090838",
+  "apr-produto_pesquisar_salvar-20261215-090945",
+  "apr-produto_pesquisar_salvar-20261215-091029",
+  "apr-produto_pesquisar_salvar-20261215-091113",
+  "apr-produto_pesquisar_salvar-20261215-091157"
+ ],
+ "tela_origem": "tela-a550b8c189",
+ "tipo": "acao",
+ "versao": 1
+}

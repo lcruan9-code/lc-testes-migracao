@@ -1,0 +1,40 @@
+{
+ "atualizado_em": "2026-12-15T09:16:46",
+ "botoes": [
+  "OK"
+ ],
+ "categoria": "dialogos",
+ "categoria_dialogo": "Sucesso",
+ "dependencias": [],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Dialogo Sucesso: Produto alterado com sucesso",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "evidencias": [
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090250\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090458\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090542\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090710\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090754\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090838\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090945\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091029\\10_01_arvore.json"
+ ],
+ "id": "dlg-1f5664e947",
+ "mensagem_modelo": "Produto alterado com sucesso",
+ "observacoes": 8,
+ "origem": "aprendizado-supervisionado",
+ "resultado": "SUCESSO",
+ "sessoes": [
+  "apr-produto_pesquisar_salvar-20261215-090250",
+  "apr-produto_pesquisar_salvar-20261215-090458",
+  "apr-produto_pesquisar_salvar-20261215-090542",
+  "apr-produto_pesquisar_salvar-20261215-090710",
+  "apr-produto_pesquisar_salvar-20261215-090754",
+  "apr-produto_pesquisar_salvar-20261215-090838",
+  "apr-produto_pesquisar_salvar-20261215-090945",
+  "apr-produto_pesquisar_salvar-20261215-091029"
+ ],
+ "tipo": "dialogo",
+ "versao": 1
+}

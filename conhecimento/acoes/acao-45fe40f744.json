@@ -1,0 +1,36 @@
+{
+ "acao": {
+  "aba": "Estoque",
+  "seletor": {
+   "janela": "produto"
+  },
+  "tipo": "clicar_aba"
+ },
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-705b4a3132"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Produto: aba Estoque",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "estado_origem": "est-786f2348bb",
+ "evidencias": [
+  "vm_resultados\\apr-produto_abas-20261215-090024\\09_01_arvore.json"
+ ],
+ "id": "acao-45fe40f744",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-b65c7e34ea",
+  "id": "tela-705b4a3132"
+ },
+ "sessoes": [
+  "apr-produto_abas-20261215-090024"
+ ],
+ "tela_origem": "tela-705b4a3132",
+ "tipo": "acao",
+ "versao": 1
+}

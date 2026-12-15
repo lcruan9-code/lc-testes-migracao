@@ -1,0 +1,829 @@
+{
+ "assinatura": {
+  "base": "javax.swing.JDialog",
+  "chaves": [
+   "botao:novo",
+   "botao:sair",
+   "botao:salvar",
+   "rotulo:apelido:",
+   "rotulo:bairro:",
+   "rotulo:celular:",
+   "rotulo:cep:",
+   "rotulo:cidade:",
+   "rotulo:email:",
+   "rotulo:emissao:",
+   "rotulo:endereco:",
+   "rotulo:estado civil:",
+   "rotulo:estado:",
+   "rotulo:ie:",
+   "rotulo:im:",
+   "rotulo:ind. ie:",
+   "rotulo:isuf:",
+   "rotulo:limite de credito:",
+   "rotulo:no:",
+   "rotulo:nome:",
+   "rotulo:orgao:",
+   "rotulo:pais:",
+   "rotulo:r. social:",
+   "rotulo:referencia:",
+   "rotulo:rg:",
+   "rotulo:sexo:",
+   "rotulo:telefone 2:",
+   "rotulo:telefone:",
+   "rotulo:tipo doc.:",
+   "tabela:codigo|nome|cpf/cnpj|ativo"
+  ],
+  "modal": true,
+  "titulo": "clientes"
+ },
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "telas",
+ "dependencias": [],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Tela 'clientes' (30 elementos estruturais)",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "estados": {
+  "est-cb8694cce1": {
+   "abas": [
+    "Pesquisar"
+   ],
+   "componentes": [
+    {
+     "chave": "tabela:codigo|nome|cpf/cnpj|ativo",
+     "classe": "javax.swing.JTable",
+     "colunas": [
+      "CÓDIGO",
+      "NOME",
+      "CPF/CNPJ",
+      "ATIVO"
+     ],
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      30,
+      344,
+      943,
+      0
+     ],
+     "tipo": "tabela"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      26,
+      607,
+      908,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "botao:novo",
+     "classe": "javax.swing.JButton",
+     "habilitado": true,
+     "rel": [
+      611,
+      660,
+      120,
+      35
+     ],
+     "texto": "Novo",
+     "tipo": "botao"
+    },
+    {
+     "chave": "botao:sair",
+     "classe": "javax.swing.JButton",
+     "habilitado": true,
+     "rel": [
+      737,
+      660,
+      120,
+      35
+     ],
+     "texto": "Sair",
+     "tipo": "botao"
+    },
+    {
+     "chave": "botao:salvar",
+     "classe": "javax.swing.JButton",
+     "habilitado": true,
+     "rel": [
+      863,
+      660,
+      120,
+      35
+     ],
+     "texto": "Salvar",
+     "tipo": "botao"
+    },
+    {
+     "chave": "rotulo:telefone:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      20,
+      254,
+      60,
+      16
+     ],
+     "texto": "Telefone:",
+     "tipo": "rotulo"
+    },
+    {
+     "chave": "rotulo:pais:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      20,
+      220,
+      60,
+      16
+     ],
+     "texto": "Pais:",
+     "tipo": "rotulo"
+    },
+    {
+     "chave": "rotulo:endereco:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      20,
+      152,
+      60,
+      16
+     ],
+     "texto": "Endereço:",
+     "tipo": "rotulo"
+    },
+    {
+     "chave": "rotulo:r. social:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      20,
+      115,
+      60,
+      16
+     ],
+     "texto": "R. Social:",
+     "tipo": "rotulo"
+    },
+    {
+     "chave": "rotulo:nome:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      20,
+      81,
+      60,
+      16
+     ],
+     "texto": "Nome:",
+     "tipo": "rotulo"
+    },
+    {
+     "chave": "rotulo:tipo doc.:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      20,
+      50,
+      60,
+      16
+     ],
+     "texto": "Tipo Doc.:",
+     "tipo": "rotulo"
+    },
+    {
+     "chave": "rotulo:referencia:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      20,
+      186,
+      60,
+      16
+     ],
+     "texto": "Referência:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": false,
+     "rel": [
+      86,
+      112,
+      897,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "classe": "javax.swing.JFormattedTextField",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      86,
+      248,
+      115,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:telefone 2:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      207,
+      254,
+      57,
+      16
+     ],
+     "texto": "Telefone 2:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "javax.swing.JTextField",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      270,
+      248,
+      115,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:celular:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      391,
+      254,
+      40,
+      16
+     ],
+     "texto": "Celular:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "javax.swing.JFormattedTextField",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      437,
+      248,
+      115,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:sexo:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      558,
+      254,
+      28,
+      16
+     ],
+     "texto": "Sexo:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "javax.swing.JComboBox",
+     "editavel": false,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      592,
+      248,
+      144,
+      28
+     ],
+     "tipo": "combo"
+    },
+    {
+     "chave": "rotulo:estado civil:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      742,
+      254,
+      64,
+      16
+     ],
+     "texto": "Estado Civil:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "javax.swing.JComboBox",
+     "editavel": false,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      812,
+      248,
+      171,
+      28
+     ],
+     "tipo": "combo"
+    },
+    {
+     "classe": "javax.swing.JComboBox",
+     "editavel": false,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      86,
+      214,
+      145,
+      28
+     ],
+     "tipo": "combo"
+    },
+    {
+     "chave": "rotulo:estado:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      237,
+      220,
+      38,
+      16
+     ],
+     "texto": "Estado:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "javax.swing.JComboBox",
+     "editavel": false,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      281,
+      214,
+      145,
+      28
+     ],
+     "tipo": "combo"
+    },
+    {
+     "chave": "rotulo:cidade:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      432,
+      220,
+      40,
+      16
+     ],
+     "texto": "Cidade:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "javax.swing.JComboBox",
+     "editavel": false,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      478,
+      214,
+      319,
+      28
+     ],
+     "tipo": "combo"
+    },
+    {
+     "chave": "rotulo:limite de credito:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      803,
+      220,
+      94,
+      16
+     ],
+     "texto": "Limite de Crédito:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoValorNumerico",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      903,
+      214,
+      80,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      86,
+      78,
+      453,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:rg:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      545,
+      84,
+      18,
+      16
+     ],
+     "texto": "RG:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      569,
+      78,
+      110,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:emissao:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      685,
+      84,
+      46,
+      16
+     ],
+     "texto": "Emissão:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "javax.swing.JFormattedTextField",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      735,
+      78,
+      100,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:orgao:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      841,
+      84,
+      36,
+      16
+     ],
+     "texto": "Órgão:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      883,
+      78,
+      100,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "classe": "javax.swing.JComboBox",
+     "editavel": false,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      86,
+      44,
+      80,
+      28
+     ],
+     "tipo": "combo"
+    },
+    {
+     "classe": "javax.swing.JFormattedTextField",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      172,
+      44,
+      150,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:ind. ie:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      371,
+      50,
+      35,
+      16
+     ],
+     "texto": "Ind. IE:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "javax.swing.JComboBox",
+     "editavel": false,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      412,
+      44,
+      180,
+      28
+     ],
+     "tipo": "combo"
+    },
+    {
+     "chave": "rotulo:ie:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      598,
+      50,
+      12,
+      16
+     ],
+     "texto": "IE:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      616,
+      44,
+      100,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:im:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      722,
+      50,
+      17,
+      16
+     ],
+     "texto": "IM:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": false,
+     "rel": [
+      745,
+      44,
+      100,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:isuf:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      851,
+      50,
+      26,
+      16
+     ],
+     "texto": "ISUF:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": false,
+     "rel": [
+      883,
+      44,
+      100,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      86,
+      180,
+      323,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:apelido:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      415,
+      186,
+      44,
+      16
+     ],
+     "texto": "Apelido:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      86,
+      146,
+      350,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:no:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      442,
+      152,
+      17,
+      16
+     ],
+     "texto": "Nº:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      465,
+      146,
+      106,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:bairro:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      577,
+      152,
+      34,
+      16
+     ],
+     "texto": "Bairro:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      617,
+      146,
+      200,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:cep:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      823,
+      152,
+      24,
+      16
+     ],
+     "texto": "Cep:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      853,
+      146,
+      87,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      465,
+      180,
+      224,
+      28
+     ],
+     "tipo": "campo"
+    },
+    {
+     "chave": "rotulo:email:",
+     "classe": "javax.swing.JLabel",
+     "habilitado": true,
+     "rel": [
+      695,
+      186,
+      32,
+      16
+     ],
+     "texto": "Email:",
+     "tipo": "rotulo"
+    },
+    {
+     "classe": "newpackage.CampoTexto",
+     "editavel": true,
+     "entrada": true,
+     "habilitado": true,
+     "rel": [
+      733,
+      180,
+      250,
+      28
+     ],
+     "tipo": "campo"
+    }
+   ],
+   "menu_aberto": [],
+   "observacoes": 1
+  }
+ },
+ "evidencias": [
+  "vm_resultados\\apr-menu_cadastros-20261215-085919\\09_01_arvore.json"
+ ],
+ "id": "tela-e003ac7442",
+ "nome": "clientes",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "sessoes": [
+  "apr-menu_cadastros-20261215-085919"
+ ],
+ "tipo": "tela",
+ "versao": 1
+}

@@ -1,0 +1,27 @@
+{
+ "atualizado_em": "2026-12-15T09:16:45",
+ "botoes": [
+  "Não (Esc)",
+  "Sim (Enter)"
+ ],
+ "categoria": "dialogos",
+ "categoria_dialogo": "Confirmar",
+ "dependencias": [],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Dialogo Confirmar: Valor do custo maior que preço de venda, deseja prosseguir?",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "evidencias": [
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090333\\10_01_arvore.json"
+ ],
+ "id": "dlg-bf5d636d46",
+ "mensagem_modelo": "Valor do custo maior que preço de venda, deseja prosseguir?",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "resultado": "CONFIRMACAO_ADICIONAL",
+ "sessoes": [
+  "apr-produto_pesquisar_salvar-20261215-090333"
+ ],
+ "tipo": "dialogo",
+ "versao": 1
+}

@@ -1,0 +1,20 @@
+{
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "excecoes",
+ "dependencias": [],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Falha na etapa 'passo 7'",
+ "divergencias": [],
+ "erro": "ErroAgente: clicar_elemento: seletor {'tipo': 'botao', 'texto': 'OK', 'so_janela_ativa': True} achou 0 elementos (esperado 1)",
+ "estado": "DESCOBERTO",
+ "etapa": "passo 7",
+ "evidencias": [],
+ "id": "exc-50a798ebb0",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "sessoes": [
+  "apr-produto_pesquisar_salvar-20261215-090333"
+ ],
+ "tipo": "excecao",
+ "versao": 1
+}

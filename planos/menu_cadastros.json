@@ -1,0 +1,16 @@
+{
+ "id": "menu_cadastros",
+ "descricao": "Menu Cadastros -> Categoria/Subcategoria, Cliente e Produto (abrir e sair de cada um)",
+ "login": true,
+ "passos": [
+  {"acao": "clicar", "descricao": "Abrir o menu Cadastros", "seletor": {"tipo": "menu", "texto": "Cadastros"}, "espera": 1},
+  {"acao": "clicar", "descricao": "Cadastros > Categoria/Subcategoria", "seletor": {"tipo": "item_menu", "texto": "Categoria/Subcategoria"}, "espera": 3},
+  {"acao": "clicar", "descricao": "Sair de Categoria/Subcategoria", "seletor": {"tipo": "botao", "texto": "Sair", "janela": "categoria"}, "espera": 2},
+  {"acao": "clicar", "descricao": "Abrir o menu Cadastros", "seletor": {"tipo": "menu", "texto": "Cadastros"}, "espera": 1},
+  {"acao": "clicar", "descricao": "Cadastros > Cliente", "seletor": {"tipo": "item_menu", "texto": "Cliente"}, "espera": 4},
+  {"acao": "clicar", "descricao": "Sair do cadastro de Cliente", "seletor": {"tipo": "botao", "texto": "Sair", "janela": "cliente"}, "espera": 2},
+  {"acao": "clicar", "descricao": "Abrir o menu Cadastros", "seletor": {"tipo": "menu", "texto": "Cadastros"}, "espera": 1},
+  {"acao": "clicar", "descricao": "Cadastros > Produto", "seletor": {"tipo": "item_menu", "texto": "Produto"}, "espera": 4},
+  {"acao": "clicar", "descricao": "Sair do cadastro de Produto", "seletor": {"tipo": "botao", "texto": "Sair", "janela": "produto"}, "espera": 2}
+ ]
+}

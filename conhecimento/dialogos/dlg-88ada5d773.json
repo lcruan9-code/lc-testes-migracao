@@ -1,0 +1,32 @@
+{
+ "atualizado_em": "2026-12-15T09:16:46",
+ "botoes": [
+  "OK"
+ ],
+ "categoria": "dialogos",
+ "categoria_dialogo": "Atenção",
+ "dependencias": [],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Dialogo Atenção: Código de barras (Gtin) inválido",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "evidencias": [
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090115\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090626\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091113\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091157\\10_01_arvore.json"
+ ],
+ "id": "dlg-88ada5d773",
+ "mensagem_modelo": "Código de barras (Gtin) inválido",
+ "observacoes": 4,
+ "origem": "aprendizado-supervisionado",
+ "resultado": "VALIDACAO_BLOQUEADA",
+ "sessoes": [
+  "apr-produto_pesquisar_salvar-20261215-090115",
+  "apr-produto_pesquisar_salvar-20261215-090626",
+  "apr-produto_pesquisar_salvar-20261215-091113",
+  "apr-produto_pesquisar_salvar-20261215-091157"
+ ],
+ "tipo": "dialogo",
+ "versao": 1
+}

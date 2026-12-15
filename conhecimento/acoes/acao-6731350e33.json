@@ -1,0 +1,37 @@
+{
+ "acao": {
+  "seletor": {
+   "texto": "Categoria/Subcategoria",
+   "tipo": "item_menu"
+  },
+  "tipo": "clicar"
+ },
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-a550b8c189",
+  "tela-e53cd8dcee"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Cadastros > Categoria/Subcategoria",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "estado_origem": "est-1f9984b9e5",
+ "evidencias": [
+  "vm_resultados\\apr-menu_cadastros-20261215-085919\\06_01_arvore.json"
+ ],
+ "id": "acao-6731350e33",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-996c73dd6b",
+  "id": "tela-e53cd8dcee"
+ },
+ "sessoes": [
+  "apr-menu_cadastros-20261215-085919"
+ ],
+ "tela_origem": "tela-a550b8c189",
+ "tipo": "acao",
+ "versao": 1
+}

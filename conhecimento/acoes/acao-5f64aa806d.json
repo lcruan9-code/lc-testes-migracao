@@ -1,0 +1,37 @@
+{
+ "acao": {
+  "seletor": {
+   "texto": "Produto",
+   "tipo": "item_menu"
+  },
+  "tipo": "clicar"
+ },
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-705b4a3132",
+  "tela-a550b8c189"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Cadastros > Produto",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "estado_origem": "est-1f9984b9e5",
+ "evidencias": [
+  "vm_resultados\\apr-menu_cadastros-20261215-085919\\12_01_arvore.json"
+ ],
+ "id": "acao-5f64aa806d",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-39b408d53a",
+  "id": "tela-705b4a3132"
+ },
+ "sessoes": [
+  "apr-menu_cadastros-20261215-085919"
+ ],
+ "tela_origem": "tela-a550b8c189",
+ "tipo": "acao",
+ "versao": 1
+}

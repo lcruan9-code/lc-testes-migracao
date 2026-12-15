@@ -1,24 +1,770 @@
-{"categoria": "telas", "evento": "descoberto", "id": "tela-a550b8c189", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
-{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
-{"categoria": "telas", "evento": "descoberto", "id": "tela-705b4a3132", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
-{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
-{"categoria": "acoes", "evento": "descoberto", "id": "acao-28d0ea0fed", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
-{"categoria": "acoes", "evento": "observado", "id": "acao-28d0ea0fed", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
-{"categoria": "telas", "evento": "em_validacao", "id": "tela-a550b8c189", "quando": "2026-12-15T08:14:57"}
-{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
-{"categoria": "acoes", "evento": "descoberto", "id": "acao-d12119a625", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
-{"categoria": "acoes", "evento": "observado", "id": "acao-d12119a625", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
-{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
-{"categoria": "telas", "evento": "em_validacao", "id": "tela-705b4a3132", "quando": "2026-12-15T08:15:39"}
-{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
-{"categoria": "acoes", "evento": "em_validacao", "id": "acao-28d0ea0fed", "quando": "2026-12-15T08:15:39"}
-{"categoria": "acoes", "evento": "observado", "id": "acao-28d0ea0fed", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
-{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
-{"categoria": "acoes", "evento": "em_validacao", "id": "acao-d12119a625", "quando": "2026-12-15T08:15:39"}
-{"categoria": "acoes", "evento": "observado", "id": "acao-d12119a625", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
-{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
-{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
-{"categoria": "acoes", "evento": "observado", "id": "acao-28d0ea0fed", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
-{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
-{"categoria": "acoes", "evento": "observado", "id": "acao-d12119a625", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
-{"categoria": "telas", "de": "sem titulo", "evento": "nomeado", "id": "tela-a550b8c189", "para": "principal", "por": "revisao", "quando": "2026-12-15T08:16:33"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-a550b8c189", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-705b4a3132", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-d4fda629d4", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "em_validacao", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-66d856ff7b", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "em_validacao", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-5ac6b1ba6e", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-e53cd8dcee", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-e53cd8dcee", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-6731350e33", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-6731350e33", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-cf3543dc64", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-cf3543dc64", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:15:38"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-e003ac7442", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-e003ac7442", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-9780a10e41", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9780a10e41", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-b4b2a469f2", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b4b2a469f2", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-5f64aa806d", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5f64aa806d", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-2cab730cd6", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2cab730cd6", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-84eab0176d", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-84eab0176d", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-001f0220a5", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-001f0220a5", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-45fe40f744", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-45fe40f744", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-2c425a61dc", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2c425a61dc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-979efcfb33", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-979efcfb33", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-e27aae76e1", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-e27aae76e1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-4c786235eb", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-4c786235eb", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-45424ac27c", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-45424ac27c", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-d804602181", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d804602181", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-2912e31788", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-b86ebd86c1", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-c3fa494891", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-9e90d65091", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "dialogos", "evento": "descoberto", "id": "dlg-88ada5d773", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-90fb4b2dbc", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-fd92aee2fa", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "validacoes", "evento": "descoberto", "id": "val-a59587b8b3", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "dialogos", "evento": "descoberto", "id": "dlg-1f5664e947", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"campos": ["resultado"], "categoria": "acoes", "evento": "divergencia", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-3f53011398", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "validacoes", "evento": "em_validacao", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "excecoes", "evento": "descoberto", "id": "exc-50a798ebb0", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "excecoes", "evento": "observado", "id": "exc-50a798ebb0", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "dialogos", "evento": "descoberto", "id": "dlg-bf5d636d46", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-bf5d636d46", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"campos": ["resultado"], "categoria": "acoes", "evento": "divergencia", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "dialogos", "evento": "em_validacao", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:15:38"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-3f53011398", "quando": "2026-12-15T09:15:38"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "dialogos", "evento": "em_validacao", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:15:38"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:15:38"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "validacoes", "evento": "observado", "id": "val-a59587b8b3", "quando": "2026-12-15T09:15:38", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "de": "sem titulo", "evento": "nomeado", "id": "tela-a550b8c189", "para": "principal", "por": "revisao", "quando": "2026-12-15T09:15:38"}
+{"categoria": "telas", "de": "principal", "evento": "nomeado", "id": "tela-a550b8c189", "para": "principal", "por": "revisao", "quando": "2026-12-15T09:16:32"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-a550b8c189", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-705b4a3132", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-d4fda629d4", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "em_validacao", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-66d856ff7b", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "em_validacao", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:32"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:32"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:32"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:32", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-5ac6b1ba6e", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-e53cd8dcee", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-e53cd8dcee", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-6731350e33", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-6731350e33", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-cf3543dc64", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-cf3543dc64", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:16:32"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-e003ac7442", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:32", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-e003ac7442", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-9780a10e41", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9780a10e41", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-b4b2a469f2", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b4b2a469f2", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-5f64aa806d", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5f64aa806d", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:33", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-2cab730cd6", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2cab730cd6", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-84eab0176d", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-84eab0176d", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-001f0220a5", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-001f0220a5", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-45fe40f744", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-45fe40f744", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-2c425a61dc", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2c425a61dc", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-979efcfb33", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-979efcfb33", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-e27aae76e1", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-e27aae76e1", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-4c786235eb", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-4c786235eb", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-45424ac27c", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-45424ac27c", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-d804602181", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d804602181", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-2912e31788", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-b86ebd86c1", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-c3fa494891", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-9e90d65091", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "dialogos", "evento": "descoberto", "id": "dlg-88ada5d773", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-90fb4b2dbc", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:33", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-a550b8c189", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-705b4a3132", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-d4fda629d4", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "em_validacao", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-66d856ff7b", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "em_validacao", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:45"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:45"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:45", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-5ac6b1ba6e", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-e53cd8dcee", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-e53cd8dcee", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-6731350e33", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-6731350e33", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-cf3543dc64", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-cf3543dc64", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:16:45"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-e003ac7442", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-e003ac7442", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-9780a10e41", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9780a10e41", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-b4b2a469f2", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b4b2a469f2", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5ac6b1ba6e", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-5f64aa806d", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-5f64aa806d", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:45", "sessao": "apr-menu_cadastros-20261215-085919"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-2cab730cd6", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2cab730cd6", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-84eab0176d", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-84eab0176d", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-001f0220a5", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-001f0220a5", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-45fe40f744", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-45fe40f744", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-2c425a61dc", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2c425a61dc", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-979efcfb33", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-979efcfb33", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-e27aae76e1", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-e27aae76e1", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-4c786235eb", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-4c786235eb", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-45424ac27c", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-45424ac27c", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-b2a001a190", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b2a001a190", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_abas-20261215-090024"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-2912e31788", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-b86ebd86c1", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-c3fa494891", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-9e90d65091", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "dialogos", "evento": "descoberto", "id": "dlg-88ada5d773", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-90fb4b2dbc", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-fd92aee2fa", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090115"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:45"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:45"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:45"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:45"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "dialogos", "evento": "descoberto", "id": "dlg-1f5664e947", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:45"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-3f53011398", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090250"}
+{"categoria": "excecoes", "evento": "descoberto", "id": "exc-50a798ebb0", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "excecoes", "evento": "observado", "id": "exc-50a798ebb0", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "dialogos", "evento": "descoberto", "id": "dlg-bf5d636d46", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-bf5d636d46", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090333"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "dialogos", "evento": "em_validacao", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:16:45"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-3f53011398", "quando": "2026-12-15T09:16:45"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:16:45", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090458"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090542"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "dialogos", "evento": "em_validacao", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:16:46"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:16:46"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090626"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090710"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090754"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090838"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-090945"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-1f5664e947", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-3f53011398", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091029"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091113"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d4fda629d4", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-2912e31788", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-b86ebd86c1", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-c3fa494891", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-9e90d65091", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "dialogos", "evento": "observado", "id": "dlg-88ada5d773", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-90fb4b2dbc", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-fd92aee2fa", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-66d856ff7b", "quando": "2026-12-15T09:16:46", "sessao": "apr-produto_pesquisar_salvar-20261215-091157"}
+{"categoria": "telas", "de": "sem titulo", "evento": "nomeado", "id": "tela-a550b8c189", "para": "principal", "por": "revisao", "quando": "2026-12-15T09:16:46"}

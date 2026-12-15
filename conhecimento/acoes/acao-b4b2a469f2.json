@@ -1,0 +1,38 @@
+{
+ "acao": {
+  "seletor": {
+   "janela": "cliente",
+   "texto": "Sair",
+   "tipo": "botao"
+  },
+  "tipo": "clicar"
+ },
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-a550b8c189",
+  "tela-e003ac7442"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Sair do cadastro de Cliente",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "estado_origem": "est-cb8694cce1",
+ "evidencias": [
+  "vm_resultados\\apr-menu_cadastros-20261215-085919\\10_01_arvore.json"
+ ],
+ "id": "acao-b4b2a469f2",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-0909f36a38",
+  "id": "tela-a550b8c189"
+ },
+ "sessoes": [
+  "apr-menu_cadastros-20261215-085919"
+ ],
+ "tela_origem": "tela-e003ac7442",
+ "tipo": "acao",
+ "versao": 1
+}

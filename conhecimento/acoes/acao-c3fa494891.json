@@ -1,0 +1,54 @@
+{
+ "acao": {
+  "tecla": "Return",
+  "tipo": "tecla"
+ },
+ "atualizado_em": "2026-12-15T09:16:46",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-705b4a3132"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Enter para pesquisar",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "estado_origem": "est-39b408d53a",
+ "evidencias": [
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090458\\08_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090542\\08_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090626\\08_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090710\\08_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090754\\08_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090838\\08_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090945\\08_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091029\\08_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091113\\08_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091157\\08_01_arvore.json"
+ ],
+ "id": "acao-c3fa494891",
+ "observacoes": 13,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-39b408d53a",
+  "id": "tela-705b4a3132"
+ },
+ "sessoes": [
+  "apr-produto_pesquisar_salvar-20261215-090115",
+  "apr-produto_pesquisar_salvar-20261215-090250",
+  "apr-produto_pesquisar_salvar-20261215-090333",
+  "apr-produto_pesquisar_salvar-20261215-090458",
+  "apr-produto_pesquisar_salvar-20261215-090542",
+  "apr-produto_pesquisar_salvar-20261215-090626",
+  "apr-produto_pesquisar_salvar-20261215-090710",
+  "apr-produto_pesquisar_salvar-20261215-090754",
+  "apr-produto_pesquisar_salvar-20261215-090838",
+  "apr-produto_pesquisar_salvar-20261215-090945",
+  "apr-produto_pesquisar_salvar-20261215-091029",
+  "apr-produto_pesquisar_salvar-20261215-091113",
+  "apr-produto_pesquisar_salvar-20261215-091157"
+ ],
+ "tela_origem": "tela-705b4a3132",
+ "tipo": "acao",
+ "versao": 1
+}

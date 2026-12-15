@@ -1,0 +1,86 @@
+{
+ "id": "produto_pesquisar_salvar",
+ "descricao": "Produto: pesquisar por codigo interno, carregar, salvar sem alterar e ler o dialogo",
+ "login": true,
+ "parametros": [
+  "produto_id"
+ ],
+ "passos": [
+  {
+   "acao": "clicar",
+   "descricao": "Abrir Produto pelo botao lateral",
+   "seletor": {
+    "tipo": "botao",
+    "texto": "Produto",
+    "so_janela_ativa": true
+   },
+   "espera": 4
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Aba Pesquisar",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Pesquisar",
+   "espera": 1
+  },
+  {
+   "acao": "digitar",
+   "descricao": "Digitar o codigo interno na pesquisa",
+   "seletor": {
+    "rotulo_contem": "Pesquisar:",
+    "janela": "produto"
+   },
+   "texto": "{produto_id}",
+   "espera": 0.5
+  },
+  {
+   "acao": "tecla",
+   "descricao": "Enter para pesquisar",
+   "tecla": "Return",
+   "espera": 3
+  },
+  {
+   "acao": "clicar_linha",
+   "descricao": "Carregar o 1o resultado",
+   "seletor": {
+    "tipo": "tabela",
+    "janela": "produto"
+   },
+   "linha": 0,
+   "espera": 2
+  },
+  {
+   "acao": "clicar",
+   "descricao": "Salvar sem alterar",
+   "seletor": {
+    "tipo": "botao",
+    "texto": "Salvar",
+    "janela": "produto"
+   },
+   "espera": 2,
+   "depende_de_dados": true
+  },
+  {
+   "acao": "clicar",
+   "descricao": "Confirmar o dialogo (OK)",
+   "seletor": {
+    "tipo": "botao",
+    "texto": "OK",
+    "so_janela_ativa": true
+   },
+   "espera": 1
+  },
+  {
+   "acao": "clicar",
+   "descricao": "Sair do Produto",
+   "seletor": {
+    "tipo": "botao",
+    "texto": "Sair",
+    "janela": "produto"
+   },
+   "espera": 2
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "acao": {
+  "seletor": {
+   "janela": "produto",
+   "texto": "Salvar",
+   "tipo": "botao"
+  },
+  "tipo": "clicar"
+ },
+ "atualizado_em": "2026-12-15T09:16:46",
+ "categoria": "acoes",
+ "depende_de_dados": true,
+ "dependencias": [
+  "dlg-88ada5d773",
+  "tela-705b4a3132"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Salvar sem alterar",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "estado_origem": "est-39b408d53a",
+ "evidencias": [
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090458\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090542\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090626\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090710\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090754\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090838\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090945\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091029\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091113\\10_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091157\\10_01_arvore.json"
+ ],
+ "id": "acao-90fb4b2dbc",
+ "observacoes": 13,
+ "origem": "aprendizado-supervisionado",
+ "sessoes": [
+  "apr-produto_pesquisar_salvar-20261215-090115",
+  "apr-produto_pesquisar_salvar-20261215-090250",
+  "apr-produto_pesquisar_salvar-20261215-090333",
+  "apr-produto_pesquisar_salvar-20261215-090458",
+  "apr-produto_pesquisar_salvar-20261215-090542",
+  "apr-produto_pesquisar_salvar-20261215-090626",
+  "apr-produto_pesquisar_salvar-20261215-090710",
+  "apr-produto_pesquisar_salvar-20261215-090754",
+  "apr-produto_pesquisar_salvar-20261215-090838",
+  "apr-produto_pesquisar_salvar-20261215-090945",
+  "apr-produto_pesquisar_salvar-20261215-091029",
+  "apr-produto_pesquisar_salvar-20261215-091113",
+  "apr-produto_pesquisar_salvar-20261215-091157"
+ ],
+ "tela_origem": "tela-705b4a3132",
+ "tipo": "acao",
+ "variantes": {
+  "res-7c43445ee9": {
+   "observacoes": 1,
+   "resultado": {
+    "categoria": "dialogos",
+    "classificacao": "CONFIRMACAO_ADICIONAL",
+    "id": "dlg-bf5d636d46"
+   }
+  },
+  "res-935a8798c1": {
+   "observacoes": 4,
+   "resultado": {
+    "categoria": "dialogos",
+    "classificacao": "VALIDACAO_BLOQUEADA",
+    "id": "dlg-88ada5d773"
+   }
+  },
+  "res-c21b1890a9": {
+   "observacoes": 8,
+   "resultado": {
+    "categoria": "dialogos",
+    "classificacao": "SUCESSO",
+    "id": "dlg-1f5664e947"
+   }
+  }
+ },
+ "versao": 1
+}

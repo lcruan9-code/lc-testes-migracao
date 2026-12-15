@@ -1,0 +1,36 @@
+{
+ "acao": {
+  "aba": "Promoção",
+  "seletor": {
+   "janela": "produto"
+  },
+  "tipo": "clicar_aba"
+ },
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-705b4a3132"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Produto: aba Promoção",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "estado_origem": "est-3c011b2679",
+ "evidencias": [
+  "vm_resultados\\apr-produto_abas-20261215-090024\\11_01_arvore.json"
+ ],
+ "id": "acao-979efcfb33",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-9c26c1886a",
+  "id": "tela-705b4a3132"
+ },
+ "sessoes": [
+  "apr-produto_abas-20261215-090024"
+ ],
+ "tela_origem": "tela-705b4a3132",
+ "tipo": "acao",
+ "versao": 1
+}

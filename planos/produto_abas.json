@@ -1,0 +1,117 @@
+{
+ "id": "produto_abas",
+ "descricao": "Cadastro de Produto: percorrer as abas do cadastro",
+ "login": true,
+ "passos": [
+  {
+   "acao": "clicar",
+   "descricao": "Abrir Produto pelo botao lateral",
+   "seletor": {
+    "tipo": "botao",
+    "texto": "Produto",
+    "so_janela_ativa": true
+   },
+   "espera": 4
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Adicionais",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Adicionais",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Tributos",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Tributos",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Preços",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Preços",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Estoque",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Estoque",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Ref. Cruzadas",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Ref. Cruzadas",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Promoção",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Promoção",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Comissão",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Comissão",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Fotos",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Fotos",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Medicamentos",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Medicamentos",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar_aba",
+   "descricao": "Produto: aba Pesquisar",
+   "seletor": {
+    "janela": "produto"
+   },
+   "aba": "Pesquisar",
+   "espera": 1.5
+  },
+  {
+   "acao": "clicar",
+   "descricao": "Sair do Produto",
+   "seletor": {
+    "tipo": "botao",
+    "texto": "Sair",
+    "janela": "produto"
+   },
+   "espera": 2
+  }
+ ]
+}

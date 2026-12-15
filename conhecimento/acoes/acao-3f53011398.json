@@ -1,0 +1,52 @@
+{
+ "acao": {
+  "seletor": {
+   "so_janela_ativa": true,
+   "texto": "OK",
+   "tipo": "botao"
+  },
+  "tipo": "clicar"
+ },
+ "atualizado_em": "2026-12-15T09:16:46",
+ "categoria": "acoes",
+ "dependencias": [
+  "dlg-1f5664e947",
+  "tela-705b4a3132"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Confirmar o dialogo (OK)",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "estado_origem": null,
+ "evidencias": [
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090250\\11_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090458\\11_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090542\\11_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090710\\11_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090754\\11_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090838\\11_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-090945\\11_01_arvore.json",
+  "vm_resultados\\apr-produto_pesquisar_salvar-20261215-091029\\11_01_arvore.json"
+ ],
+ "id": "acao-3f53011398",
+ "observacoes": 8,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-39b408d53a",
+  "id": "tela-705b4a3132"
+ },
+ "sessoes": [
+  "apr-produto_pesquisar_salvar-20261215-090250",
+  "apr-produto_pesquisar_salvar-20261215-090458",
+  "apr-produto_pesquisar_salvar-20261215-090542",
+  "apr-produto_pesquisar_salvar-20261215-090710",
+  "apr-produto_pesquisar_salvar-20261215-090754",
+  "apr-produto_pesquisar_salvar-20261215-090838",
+  "apr-produto_pesquisar_salvar-20261215-090945",
+  "apr-produto_pesquisar_salvar-20261215-091029"
+ ],
+ "tela_origem": "dlg-1f5664e947",
+ "tipo": "acao",
+ "versao": 1
+}

@@ -1,0 +1,38 @@
+{
+ "acao": {
+  "seletor": {
+   "janela": "categoria",
+   "texto": "Sair",
+   "tipo": "botao"
+  },
+  "tipo": "clicar"
+ },
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-a550b8c189",
+  "tela-e53cd8dcee"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Sair de Categoria/Subcategoria",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "estado_origem": "est-996c73dd6b",
+ "evidencias": [
+  "vm_resultados\\apr-menu_cadastros-20261215-085919\\07_01_arvore.json"
+ ],
+ "id": "acao-cf3543dc64",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-0909f36a38",
+  "id": "tela-a550b8c189"
+ },
+ "sessoes": [
+  "apr-menu_cadastros-20261215-085919"
+ ],
+ "tela_origem": "tela-e53cd8dcee",
+ "tipo": "acao",
+ "versao": 1
+}

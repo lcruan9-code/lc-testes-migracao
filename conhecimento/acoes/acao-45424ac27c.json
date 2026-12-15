@@ -1,0 +1,36 @@
+{
+ "acao": {
+  "aba": "Medicamentos",
+  "seletor": {
+   "janela": "produto"
+  },
+  "tipo": "clicar_aba"
+ },
+ "atualizado_em": "2026-12-15T09:16:45",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-705b4a3132"
+ ],
+ "descoberto_em": "2026-12-15T09:16:45",
+ "descricao": "Produto: aba Medicamentos",
+ "divergencias": [],
+ "estado": "DESCOBERTO",
+ "estado_origem": "est-8266aee670",
+ "evidencias": [
+  "vm_resultados\\apr-produto_abas-20261215-090024\\14_01_arvore.json"
+ ],
+ "id": "acao-45424ac27c",
+ "observacoes": 1,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "estado": "est-786f2348bb",
+  "id": "tela-705b4a3132"
+ },
+ "sessoes": [
+  "apr-produto_abas-20261215-090024"
+ ],
+ "tela_origem": "tela-705b4a3132",
+ "tipo": "acao",
+ "versao": 1
+}
