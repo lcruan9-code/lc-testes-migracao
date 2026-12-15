@@ -1,0 +1,11 @@
+{
+ "id": "navegar_produto",
+ "descricao": "Tela principal -> cadastro de Produto (botao lateral) -> Sair de volta a principal",
+ "login": true,
+ "passos": [
+  {"acao": "clicar", "descricao": "Abrir o cadastro de Produto pelo botao lateral da tela principal",
+   "seletor": {"tipo": "botao", "texto": "Produto", "so_janela_ativa": true}, "espera": 4},
+  {"acao": "clicar", "descricao": "Fechar o cadastro de Produto pelo botao Sair",
+   "seletor": {"tipo": "botao", "texto": "Sair", "janela": "produto"}, "espera": 2}
+ ]
+}

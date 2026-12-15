@@ -1,0 +1,24 @@
+{"categoria": "telas", "evento": "descoberto", "id": "tela-a550b8c189", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "descoberto", "id": "tela-705b4a3132", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-28d0ea0fed", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-28d0ea0fed", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "em_validacao", "id": "tela-a550b8c189", "quando": "2026-12-15T08:14:57"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "descoberto", "id": "acao-d12119a625", "origem": "aprendizado-supervisionado", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d12119a625", "quando": "2026-12-15T08:14:57", "sessao": "apr-navegar_produto-20261215-081325"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "em_validacao", "id": "tela-705b4a3132", "quando": "2026-12-15T08:15:39"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-28d0ea0fed", "quando": "2026-12-15T08:15:39"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-28d0ea0fed", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "acoes", "evento": "em_validacao", "id": "acao-d12119a625", "quando": "2026-12-15T08:15:39"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d12119a625", "quando": "2026-12-15T08:15:39", "sessao": "apr-navegar_produto-20261215-081457"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-705b4a3132", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-28d0ea0fed", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "evento": "observado", "id": "tela-a550b8c189", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "acoes", "evento": "observado", "id": "acao-d12119a625", "quando": "2026-12-15T08:16:21", "sessao": "apr-navegar_produto-20261215-081539"}
+{"categoria": "telas", "de": "sem titulo", "evento": "nomeado", "id": "tela-a550b8c189", "para": "principal", "por": "revisao", "quando": "2026-12-15T08:16:33"}

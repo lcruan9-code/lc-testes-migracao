@@ -1,0 +1,40 @@
+{
+ "acao": {
+  "seletor": {
+   "so_janela_ativa": true,
+   "texto": "Produto",
+   "tipo": "botao"
+  },
+  "tipo": "clicar"
+ },
+ "atualizado_em": "2026-12-15T08:16:21",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-705b4a3132",
+  "tela-a550b8c189"
+ ],
+ "descoberto_em": "2026-12-15T08:14:57",
+ "descricao": "Abrir o cadastro de Produto pelo botao lateral da tela principal",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "evidencias": [
+  "vm_resultados\\apr-navegar_produto-20261215-081325\\05_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081457\\05_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081539\\05_01_arvore.json"
+ ],
+ "id": "acao-28d0ea0fed",
+ "observacoes": 3,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "id": "tela-705b4a3132"
+ },
+ "sessoes": [
+  "apr-navegar_produto-20261215-081325",
+  "apr-navegar_produto-20261215-081457",
+  "apr-navegar_produto-20261215-081539"
+ ],
+ "tela_origem": "tela-a550b8c189",
+ "tipo": "acao",
+ "versao": 1
+}

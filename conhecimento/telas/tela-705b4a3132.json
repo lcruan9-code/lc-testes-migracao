@@ -1,0 +1,451 @@
+{
+ "assinatura": {
+  "base": "javax.swing.JDialog",
+  "chaves": [
+   "botao:duplicar",
+   "botao:novo",
+   "botao:sair",
+   "botao:salvar",
+   "rotulo:barras:",
+   "rotulo:categoria:",
+   "rotulo:codigo interno:",
+   "rotulo:codigo:",
+   "rotulo:descricao:",
+   "rotulo:fabricante:",
+   "rotulo:fornecedor:",
+   "rotulo:nome:",
+   "rotulo:referencia:",
+   "rotulo:subcategoria:",
+   "rotulo:tipo:",
+   "rotulo:unidade:",
+   "tabela:interno|codigo|referencia|barras|nome|venda|estoque|status"
+  ],
+  "modal": true,
+  "titulo": "produto"
+ },
+ "atualizado_em": "2026-12-15T08:16:21",
+ "categoria": "telas",
+ "componentes": [
+  {
+   "chave": "rotulo:codigo interno:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    20,
+    83,
+    83,
+    16
+   ],
+   "texto": "Código Interno:",
+   "tipo": "rotulo"
+  },
+  {
+   "chave": "rotulo:nome:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    20,
+    117,
+    36,
+    16
+   ],
+   "texto": "Nome:",
+   "tipo": "rotulo"
+  },
+  {
+   "chave": "rotulo:descricao:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    20,
+    151,
+    54,
+    16
+   ],
+   "texto": "Descrição:",
+   "tipo": "rotulo"
+  },
+  {
+   "chave": "rotulo:categoria:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    20,
+    185,
+    54,
+    16
+   ],
+   "texto": "Categoria:",
+   "tipo": "rotulo"
+  },
+  {
+   "chave": "rotulo:fabricante:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    20,
+    219,
+    58,
+    16
+   ],
+   "texto": "Fabricante:",
+   "tipo": "rotulo"
+  },
+  {
+   "classe": "newpackage.CampoTexto",
+   "editavel": false,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    109,
+    77,
+    120,
+    28
+   ],
+   "tipo": "campo"
+  },
+  {
+   "chave": "rotulo:codigo:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    235,
+    83,
+    42,
+    16
+   ],
+   "texto": "Código:",
+   "tipo": "rotulo"
+  },
+  {
+   "classe": "newpackage.CampoTexto",
+   "editavel": true,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    283,
+    77,
+    188,
+    28
+   ],
+   "tipo": "campo"
+  },
+  {
+   "chave": "rotulo:referencia:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    477,
+    83,
+    58,
+    16
+   ],
+   "texto": "Referência:",
+   "tipo": "rotulo"
+  },
+  {
+   "classe": "newpackage.CampoTexto",
+   "editavel": true,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    541,
+    77,
+    188,
+    28
+   ],
+   "tipo": "campo"
+  },
+  {
+   "classe": "newpackage.CampoTexto",
+   "editavel": true,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    109,
+    145,
+    620,
+    28
+   ],
+   "tipo": "campo"
+  },
+  {
+   "classe": "newpackage.CampoTexto",
+   "editavel": true,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    109,
+    111,
+    620,
+    28
+   ],
+   "tipo": "campo"
+  },
+  {
+   "chave": "rotulo:unidade:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    735,
+    117,
+    47,
+    16
+   ],
+   "texto": "Unidade:",
+   "tipo": "rotulo"
+  },
+  {
+   "chave": "rotulo:tipo:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    735,
+    151,
+    47,
+    16
+   ],
+   "texto": "Tipo:",
+   "tipo": "rotulo"
+  },
+  {
+   "chave": "rotulo:barras:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    735,
+    83,
+    47,
+    16
+   ],
+   "texto": "Barras:",
+   "tipo": "rotulo"
+  },
+  {
+   "classe": "newpackage.CampoTexto",
+   "editavel": true,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    788,
+    77,
+    136,
+    28
+   ],
+   "tipo": "campo"
+  },
+  {
+   "classe": "javax.swing.JComboBox",
+   "editavel": false,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    788,
+    111,
+    177,
+    28
+   ],
+   "tipo": "combo"
+  },
+  {
+   "classe": "javax.swing.JComboBox",
+   "editavel": false,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    788,
+    145,
+    177,
+    28
+   ],
+   "tipo": "combo"
+  },
+  {
+   "classe": "javax.swing.JComboBox",
+   "editavel": false,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    109,
+    179,
+    352,
+    28
+   ],
+   "tipo": "combo"
+  },
+  {
+   "classe": "javax.swing.JComboBox",
+   "editavel": false,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    109,
+    213,
+    352,
+    28
+   ],
+   "tipo": "combo"
+  },
+  {
+   "chave": "rotulo:fornecedor:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    467,
+    219,
+    82,
+    16
+   ],
+   "texto": "Fornecedor:",
+   "tipo": "rotulo"
+  },
+  {
+   "chave": "rotulo:subcategoria:",
+   "classe": "javax.swing.JLabel",
+   "habilitado": true,
+   "rel": [
+    467,
+    185,
+    82,
+    16
+   ],
+   "texto": "Subcategoria:",
+   "tipo": "rotulo"
+  },
+  {
+   "classe": "javax.swing.JComboBox",
+   "editavel": false,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    555,
+    213,
+    410,
+    28
+   ],
+   "tipo": "combo"
+  },
+  {
+   "classe": "javax.swing.JComboBox",
+   "editavel": false,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    555,
+    179,
+    410,
+    28
+   ],
+   "tipo": "combo"
+  },
+  {
+   "chave": "botao:novo",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    467,
+    647,
+    120,
+    35
+   ],
+   "texto": "Novo",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:duplicar",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    593,
+    647,
+    120,
+    35
+   ],
+   "texto": "Duplicar",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:sair",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    719,
+    647,
+    120,
+    35
+   ],
+   "texto": "Sair",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:salvar",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    845,
+    647,
+    120,
+    35
+   ],
+   "texto": "Salvar",
+   "tipo": "botao"
+  },
+  {
+   "chave": "tabela:interno|codigo|referencia|barras|nome|venda|estoque|status",
+   "classe": "javax.swing.JTable",
+   "colunas": [
+    "INTERNO",
+    "CÓDIGO",
+    "REFERÊNCIA",
+    "BARRAS",
+    "NOME",
+    "VENDA",
+    "ESTOQUE",
+    "STATUS"
+   ],
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    30,
+    309,
+    925,
+    0
+   ],
+   "tipo": "tabela"
+  },
+  {
+   "classe": "newpackage.CampoTexto",
+   "editavel": true,
+   "entrada": true,
+   "habilitado": true,
+   "rel": [
+    20,
+    607,
+    902,
+    28
+   ],
+   "tipo": "campo"
+  }
+ ],
+ "dependencias": [],
+ "descoberto_em": "2026-12-15T08:14:57",
+ "descricao": "Tela 'produto' (17 elementos estruturais)",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "evidencias": [
+  "vm_resultados\\apr-navegar_produto-20261215-081325\\05_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081457\\05_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081539\\05_01_arvore.json"
+ ],
+ "id": "tela-705b4a3132",
+ "nome": "produto",
+ "observacoes": 3,
+ "origem": "aprendizado-supervisionado",
+ "sessoes": [
+  "apr-navegar_produto-20261215-081325",
+  "apr-navegar_produto-20261215-081457",
+  "apr-navegar_produto-20261215-081539"
+ ],
+ "tipo": "tela",
+ "versao": 1
+}

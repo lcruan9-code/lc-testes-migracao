@@ -1,0 +1,40 @@
+{
+ "acao": {
+  "seletor": {
+   "janela": "produto",
+   "texto": "Sair",
+   "tipo": "botao"
+  },
+  "tipo": "clicar"
+ },
+ "atualizado_em": "2026-12-15T08:16:21",
+ "categoria": "acoes",
+ "dependencias": [
+  "tela-705b4a3132",
+  "tela-a550b8c189"
+ ],
+ "descoberto_em": "2026-12-15T08:14:57",
+ "descricao": "Fechar o cadastro de Produto pelo botao Sair",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "evidencias": [
+  "vm_resultados\\apr-navegar_produto-20261215-081325\\06_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081457\\06_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081539\\06_01_arvore.json"
+ ],
+ "id": "acao-d12119a625",
+ "observacoes": 3,
+ "origem": "aprendizado-supervisionado",
+ "resultado": {
+  "categoria": "telas",
+  "id": "tela-a550b8c189"
+ },
+ "sessoes": [
+  "apr-navegar_produto-20261215-081325",
+  "apr-navegar_produto-20261215-081457",
+  "apr-navegar_produto-20261215-081539"
+ ],
+ "tela_origem": "tela-705b4a3132",
+ "tipo": "acao",
+ "versao": 1
+}

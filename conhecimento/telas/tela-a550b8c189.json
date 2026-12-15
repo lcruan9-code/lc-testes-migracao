@@ -1,0 +1,915 @@
+{
+ "assinatura": {
+  "base": "javax.swing.JFrame",
+  "chaves": [
+   "botao:ajuda",
+   "botao:balcao",
+   "botao:cliente",
+   "botao:contas a pagar",
+   "botao:contas a receber",
+   "botao:dashboard",
+   "botao:entrada estoque",
+   "botao:faturamento",
+   "botao:logoff",
+   "botao:multi empresa",
+   "botao:pdv",
+   "botao:produto",
+   "botao:saida estoque",
+   "botao:sair",
+   "botao:suporte",
+   "menu:ajuda",
+   "menu:b.i.",
+   "menu:cadastros",
+   "menu:configuracao",
+   "menu:estoque",
+   "menu:farma",
+   "menu:financeiro",
+   "menu:fiscal",
+   "menu:integracao",
+   "menu:relatorios",
+   "menu:vendas"
+  ],
+  "modal": false,
+  "titulo": ""
+ },
+ "atualizado_em": "2026-12-15T08:16:33",
+ "categoria": "telas",
+ "componentes": [
+  {
+   "chave": "botao:sair",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    718,
+    190,
+    42
+   ],
+   "texto": "Sair",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:suporte",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    622,
+    190,
+    42
+   ],
+   "texto": "Suporte",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:multi empresa",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    526,
+    190,
+    42
+   ],
+   "texto": "Multi empresa",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:dashboard",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    478,
+    190,
+    42
+   ],
+   "texto": "Dashboard",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:contas a pagar",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    430,
+    190,
+    42
+   ],
+   "texto": "Contas a Pagar",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:contas a receber",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    382,
+    190,
+    42
+   ],
+   "texto": "Contas a Receber",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:saida estoque",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    334,
+    190,
+    42
+   ],
+   "texto": "Saida Estoque",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:entrada estoque",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    286,
+    190,
+    42
+   ],
+   "texto": "Entrada Estoque",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:produto",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    238,
+    190,
+    42
+   ],
+   "texto": "Produto",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:cliente",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    190,
+    190,
+    42
+   ],
+   "texto": "Cliente",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:faturamento",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    142,
+    190,
+    42
+   ],
+   "texto": "Faturamento",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:balcao",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    94,
+    190,
+    42
+   ],
+   "texto": "Balcão",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:pdv",
+   "classe": "javax.swing.JButton",
+   "habilitado": false,
+   "rel": [
+    20,
+    46,
+    190,
+    42
+   ],
+   "texto": "PDV",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:logoff",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    574,
+    190,
+    42
+   ],
+   "texto": "Logoff",
+   "tipo": "botao"
+  },
+  {
+   "chave": "botao:ajuda",
+   "classe": "javax.swing.JButton",
+   "habilitado": true,
+   "rel": [
+    20,
+    670,
+    190,
+    42
+   ],
+   "texto": "Ajuda",
+   "tipo": "botao"
+  },
+  {
+   "chave": "menu:vendas",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "texto": "PDV"
+    },
+    {
+     "texto": "Balcão"
+    },
+    {
+     "texto": "Gourmet"
+    },
+    {
+     "texto": "Ordem de Serviços"
+    },
+    {
+     "texto": "Pedido de Venda"
+    },
+    {
+     "texto": "Faturamento"
+    },
+    {
+     "texto": "Retaguarda"
+    },
+    {
+     "texto": "Devolução"
+    }
+   ],
+   "rel": [
+    16,
+    8,
+    59,
+    31
+   ],
+   "texto": "Vendas",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:estoque",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "itens": [
+      {
+       "texto": "Produtos"
+      }
+     ],
+     "texto": "Entrada"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Produtos"
+      }
+     ],
+     "texto": "Saída"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Empresas"
+      },
+      {
+       "texto": "Local de estoque"
+      }
+     ],
+     "texto": "Transferência"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Ajuste de estoque"
+      },
+      {
+       "texto": "Contagem de estoque"
+      },
+      {
+       "texto": "Inventário de estoque"
+      }
+     ],
+     "texto": "Ajustes"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Administração"
+      }
+     ],
+     "texto": "Lote/Vencimento"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Expedição"
+      },
+      {
+       "texto": "Retira"
+      },
+      {
+       "texto": "Romaneio"
+      }
+     ],
+     "texto": "Controle de Entregas"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Administração"
+      }
+     ],
+     "texto": "Balanças"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Emissão"
+      }
+     ],
+     "texto": "Etiquetas"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Administração"
+      }
+     ],
+     "texto": "Terminal de Consulta"
+    },
+    {
+     "texto": "Atualização de Preços"
+    }
+   ],
+   "rel": [
+    75,
+    8,
+    63,
+    31
+   ],
+   "texto": "Estoque",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:financeiro",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "texto": "Receber"
+    },
+    {
+     "texto": "Pagar"
+    },
+    {
+     "texto": "Controle de Caixa"
+    },
+    {
+     "texto": "Controle Carta de Crédito"
+    },
+    {
+     "texto": "Controle de Cartões"
+    },
+    {
+     "texto": "Controle Fidelidade"
+    },
+    {
+     "texto": "Remessa/Retorno Bancária"
+    }
+   ],
+   "rel": [
+    138,
+    8,
+    75,
+    31
+   ],
+   "texto": "Financeiro",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:fiscal",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "NF-e"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "NFC-e"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "MD-e"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "MDF-e"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "CT-e"
+    },
+    {
+     "texto": "Sintegra"
+    },
+    {
+     "texto": "Sped"
+    }
+   ],
+   "rel": [
+    213,
+    8,
+    47,
+    31
+   ],
+   "texto": "Fiscal",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:farma",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Relatórios"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "SNGPC"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Autorizador"
+      },
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "Farmacia Popular"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "PBM"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Atualização de Preços"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "Abcfarma"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Atualização de Preços"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "Pharmacos Unitex"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Arquivo LC"
+      }
+     ],
+     "texto": "Atualização de Preços"
+    }
+   ],
+   "rel": [
+    260,
+    8,
+    52,
+    31
+   ],
+   "texto": "Farma",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:cadastros",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "texto": "Produto"
+    },
+    {
+     "texto": "Serviço"
+    },
+    {
+     "texto": "Cliente"
+    },
+    {
+     "texto": "Usuário"
+    },
+    {
+     "texto": "Empresa"
+    },
+    {
+     "texto": "Caixa"
+    },
+    {
+     "texto": "Categoria/Subcategoria"
+    },
+    {
+     "texto": "Cesta/Bolsa"
+    },
+    {
+     "texto": "Comanda/Mesa"
+    },
+    {
+     "texto": "Conta Bancária"
+    },
+    {
+     "texto": "Contabilista"
+    },
+    {
+     "texto": "Conta Movimento"
+    },
+    {
+     "texto": "Convênio"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Grupo de Tributação - Saída"
+      },
+      {
+       "texto": "Grupo de Tributação - Entrada"
+      },
+      {
+       "texto": "Ajuste de Tributação"
+      },
+      {
+       "texto": "Natureza da Operação"
+      },
+      {
+       "texto": "CST"
+      },
+      {
+       "texto": "CEST"
+      },
+      {
+       "texto": "CFOP"
+      },
+      {
+       "texto": "NCM"
+      }
+     ],
+     "texto": "Fiscal"
+    },
+    {
+     "texto": "Fabricante"
+    },
+    {
+     "texto": "Forma de Pagamento"
+    },
+    {
+     "texto": "Fornecedor"
+    },
+    {
+     "texto": "Grupo de Impressão"
+    },
+    {
+     "texto": "Local de Estoque"
+    },
+    {
+     "texto": "Plano de Contas"
+    },
+    {
+     "texto": "Plano de Pagamento"
+    },
+    {
+     "texto": "Rotas"
+    },
+    {
+     "texto": "Transportadora"
+    },
+    {
+     "texto": "Unidade"
+    },
+    {
+     "texto": "Veículo"
+    },
+    {
+     "texto": "Voucher"
+    },
+    {
+     "texto": "Kit de Produtos"
+    },
+    {
+     "texto": "UF"
+    }
+   ],
+   "rel": [
+    312,
+    8,
+    75,
+    31
+   ],
+   "texto": "Cadastros",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:configuracao",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "texto": "Parâmetros"
+    },
+    {
+     "texto": "PDV"
+    },
+    {
+     "texto": "Importar Tab. IBPT"
+    },
+    {
+     "texto": "Importar/Exportar Tabela"
+    }
+   ],
+   "rel": [
+    387,
+    8,
+    94,
+    31
+   ],
+   "texto": "Configuração",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:integracao",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "LC Pay"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "Smart TEF"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "Shipay"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "Imendes"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "Força de Vendas"
+    },
+    {
+     "itens": [
+      {
+       "texto": "Gerenciador"
+      },
+      {
+       "texto": "Configuração"
+      }
+     ],
+     "texto": "Mercado Pago Point"
+    }
+   ],
+   "rel": [
+    481,
+    8,
+    78,
+    31
+   ],
+   "texto": "Integração",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:relatorios",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "texto": "Estoque"
+    },
+    {
+     "texto": "Vendas"
+    },
+    {
+     "texto": "Caixa"
+    },
+    {
+     "texto": "Financeiro"
+    },
+    {
+     "texto": "OS"
+    },
+    {
+     "texto": "Gourmet"
+    },
+    {
+     "texto": "Cadastros"
+    },
+    {
+     "texto": "Fiscal"
+    }
+   ],
+   "rel": [
+    559,
+    8,
+    75,
+    31
+   ],
+   "texto": "Relatórios",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:b.i.",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "texto": "Dashboard"
+    },
+    {
+     "texto": "Dashboard Web"
+    }
+   ],
+   "rel": [
+    634,
+    8,
+    32,
+    31
+   ],
+   "texto": "B.I.",
+   "tipo": "menu"
+  },
+  {
+   "chave": "menu:ajuda",
+   "classe": "javax.swing.JMenu",
+   "habilitado": true,
+   "itens": [
+    {
+     "texto": "Suporte Remoto"
+    },
+    {
+     "texto": "Base de Conhecimento"
+    },
+    {
+     "texto": "Contato"
+    }
+   ],
+   "rel": [
+    666,
+    8,
+    49,
+    31
+   ],
+   "texto": "Ajuda",
+   "tipo": "menu"
+  }
+ ],
+ "dependencias": [],
+ "descoberto_em": "2026-12-15T08:14:57",
+ "descricao": "Tela 'sem titulo' (26 elementos estruturais)",
+ "divergencias": [],
+ "estado": "EM_VALIDACAO",
+ "evidencias": [
+  "vm_resultados\\apr-navegar_produto-20261215-081325\\04_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081325\\06_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081457\\04_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081457\\06_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081539\\04_01_arvore.json",
+  "vm_resultados\\apr-navegar_produto-20261215-081539\\06_01_arvore.json"
+ ],
+ "id": "tela-a550b8c189",
+ "nome": "principal",
+ "observacoes": 6,
+ "origem": "aprendizado-supervisionado",
+ "sessoes": [
+  "apr-navegar_produto-20261215-081325",
+  "apr-navegar_produto-20261215-081457",
+  "apr-navegar_produto-20261215-081539"
+ ],
+ "tipo": "tela",
+ "versao": 1
+}
