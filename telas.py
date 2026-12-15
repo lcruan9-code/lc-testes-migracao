@@ -61,15 +61,27 @@ def assinatura(jan: dict) -> dict:
 
 
 def semelhanca(a: dict, b: dict) -> float:
-    """0..1. Titulo (quando os dois tem) e classe base precisam bater; depois Jaccard das chaves."""
+    """0..1. Classe base e modal precisam bater. Janela com titulo estrutural: o titulo identifica
+    (a aba aberta muda os elementos visiveis, mas e a mesma tela). Sem titulo: Jaccard das chaves."""
     if a.get("base") != b.get("base") or a.get("modal") != b.get("modal"):
         return 0.0
-    if a.get("titulo") and b.get("titulo") and a["titulo"] != b["titulo"]:
-        return 0.0
+    if a.get("titulo") and b.get("titulo"):
+        return 1.0 if a["titulo"] == b["titulo"] else 0.0
     ca, cb = set(a.get("chaves", [])), set(b.get("chaves", []))
     if not ca and not cb:
         return 1.0 if a.get("titulo") == b.get("titulo") else 0.0
     return len(ca & cb) / len(ca | cb)
+
+
+def estado_da_tela(jan: dict) -> dict:
+    """Estado dentro da mesma tela: abas selecionadas (na ordem da arvore) e menu aberto."""
+    comps = _componentes(jan)
+    abas = []
+    for c in comps:
+        if c["tipo"] == "abas" and c.get("abas") and 0 <= c.get("aba_selecionada", -1) < len(c["abas"]):
+            abas.append(c["abas"][c["aba_selecionada"]]["texto"].strip())
+    menu = sorted({(c.get("texto") or "").strip() for c in comps if c["tipo"] == "item_menu" and c.get("texto")})
+    return {"abas": abas, "menu_aberto": menu}
 
 
 def identificar(ass: dict, telas: list[dict]) -> tuple[dict | None, float]:

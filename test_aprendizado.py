@@ -199,3 +199,70 @@ def test_nomear_nao_muda_estado(tmp_path):
     b.observar("telas", "t1", {"nome": "sem titulo"}, "s1", "t")
     assert b.nomear("telas", "t1", "principal", "rev")["estado"] == "DESCOBERTO"
     assert BaseConhecimento(tmp_path).carregar().obter("telas", "t1")["nome"] == "principal"
+
+
+def tela_produto_aba(aba_sel, nome_registro="X"):
+    a = tela_produto(nome_registro)
+    a["janelas"][0]["raiz"]["filhos"].append(
+        comp("javax.swing.JTabbedPane", abas=[{"texto": "Pesquisar"}, {"texto": "Precos"}], aba_selecionada=aba_sel))
+    if aba_sel == 1:
+        a["janelas"][0]["raiz"]["filhos"].append(comp("javax.swing.JLabel", "Preco Venda:"))
+    return a
+
+
+def test_aba_diferente_e_estado_da_mesma_tela(tmp_path):
+    b = BaseConhecimento(tmp_path)
+    p = {"acao": "clicar_aba", "aba": "Precos"}
+    a = aprender.registrar_transicao(b, tela_produto_aba(0), p, tela_produto_aba(1), "s1", None, None, {})
+    assert len(b.todos("telas")) == 1
+    tela = b.todos("telas")[0]
+    assert a["resultado"]["id"] == tela["id"] and a["resultado"]["estado"] != a["estado_origem"]
+    assert sorted(e["abas"][0] for e in tela["estados"].values()) == ["Pesquisar", "Precos"]
+
+
+def test_parametros_substituidos_no_job_e_placeholder_na_base(tmp_path):
+    plano = {"id": "p", "login": False, "passos": [
+        {"acao": "digitar", "seletor": {"rotulo": "Codigo:"}, "texto": "{produto_id}"},
+        {"acao": "tecla", "tecla": "Return"}]}
+    job = aprender.montar_job(plano, "j", {"produto_id": 42})
+    assert job["etapas"][3]["acoes"][0] == {"action": "digitar_em", "seletor": {"rotulo": "Codigo:"}, "texto": "42"}
+    assert job["etapas"][4]["acoes"][0] == {"action": "key", "text": "Return"}
+    with pytest.raises(ValueError, match="sem valor"):
+        aprender.montar_job(plano, "j", {})
+    b = BaseConhecimento(tmp_path)
+    a = aprender.registrar_transicao(b, tela_produto(), plano["passos"][0], tela_produto(), "s1", None, None, {})
+    assert a["acao"]["texto"] == "{produto_id}"
+
+
+def test_acao_dependente_de_dados_guarda_variantes_sem_divergencia(tmp_path):
+    b = BaseConhecimento(tmp_path)
+    p = {"acao": "clicar", "seletor": {"tipo": "botao", "texto": "Salvar"}, "depende_de_dados": True}
+    atencao = arvore("V4.0.0", comp("javax.swing.JLabel", "Atenção - ADMIN"), comp("javax.swing.JTextArea", "Gtin inválido"),
+                     comp("javax.swing.JButton", "OK"), modal=True, base="javax.swing.JDialog")
+    aprender.registrar_transicao(b, tela_produto(), p, dialogo_sucesso(), "s1", None, None, {})
+    a = aprender.registrar_transicao(b, tela_produto(), p, atencao, "s2", None, None, {})
+    assert not a["divergencias"] and "resultado" not in a
+    assert sorted(v["resultado"]["classificacao"] for v in a["variantes"].values()) == ["SUCESSO", "VALIDACAO_BLOQUEADA"]
+
+
+def test_previsao_errada_vira_divergencia(tmp_path):
+    b = BaseConhecimento(tmp_path)
+    regra = {"regra": "R06", "descricao": "gtin"}
+    for s in ("s1", "s2", "s3"):
+        aprender.registrar_previsao(b, regra, s, None, True, True)
+    item = aprender.registrar_previsao(b, regra, "s4", None, True, False)
+    assert item["acerto"] is True and len(item["divergencias"]) == 1
+
+
+def test_decisoes_sobrevivem_a_reconstrucao(tmp_path):
+    b = BaseConhecimento(tmp_path)
+    for s in ("s1", "s2", "s3"):
+        b.observar("telas", "t1", {"nome": "sem titulo"}, s, "t")
+    b.nomear("telas", "t1", "principal", "rev")
+    b.aprovar("telas", "t1", "rev")
+    nova = BaseConhecimento(tmp_path)  # base "reconstruida": itens refeitos do zero
+    for s in ("s1", "s2", "s3"):
+        nova.observar("telas", "t1", {"nome": "sem titulo"}, s, "t")
+    assert nova.reaplicar_decisoes() == []
+    t = nova.obter("telas", "t1")
+    assert t["nome"] == "principal" and t["estado"] == "VALIDADO"

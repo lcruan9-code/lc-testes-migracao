@@ -7,6 +7,7 @@ Estrutura em disco (pasta `conhecimento/`):
     dialogos/<id>.json     dialogos/mensagens observados e a classificacao do resultado
     fluxos/<id>.json       caminhos de navegacao (sequencias de acoes)
     excecoes/<id>.json     estados desconhecidos encontrados (para aprender depois)
+    validacoes/<id>.json   regras de validacao do LC e o quanto a previsao bateu com a tela
     historico/aprendizado.jsonl   log de todos os eventos (descoberta, observacao, promocao...)
 
 Estados: DESCOBERTO -> EM_VALIDACAO -> VALIDADO; OBSOLETO quando deixa de corresponder.
@@ -21,7 +22,7 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-CATEGORIAS = ("telas", "acoes", "dialogos", "fluxos", "excecoes")
+CATEGORIAS = ("telas", "acoes", "dialogos", "fluxos", "excecoes", "validacoes")
 ESTADOS = ("DESCOBERTO", "EM_VALIDACAO", "VALIDADO", "OBSOLETO")
 MIN_OBSERVACOES_VALIDAR = 3
 MIN_SESSOES_VALIDAR = 2
@@ -123,24 +124,56 @@ class BaseConhecimento:
             return False, f"{len(item['sessoes'])} sessao(oes); minimo {MIN_SESSOES_VALIDAR}"
         return True, "ok"
 
-    def aprovar(self, cat: str, item_id: str, por: str) -> dict:
+    def aprovar(self, cat: str, item_id: str, por: str, registrar: bool = True) -> dict:
         """Promove a VALIDADO (so se reproduzido o suficiente e sem divergencias)."""
         item = self._exigir(cat, item_id)
         ok, motivo = self.pronto_para_validar(item)
         if not ok:
             raise ErroConhecimento(f"{item_id} nao pode ser validado: {motivo}")
+        if registrar:
+            self._decisao("aprovar", cat, item_id, por)
         return self._mudar_estado(cat, item, "VALIDADO", por)
 
-    def nomear(self, cat: str, item_id: str, nome: str, por: str) -> dict:
+    def _decisao(self, acao: str, cat: str, item_id: str, por: str, **extra) -> None:
+        """Decisoes humanas ficam em decisoes.jsonl: sobrevivem a reconstrucao da base."""
+        self.pasta.mkdir(parents=True, exist_ok=True)
+        linha = {"quando": agora(), "acao": acao, "categoria": cat, "id": item_id, "por": por, **extra}
+        with open(self.pasta / "decisoes.jsonl", "a", encoding="utf-8") as f:
+            f.write(json.dumps(linha, ensure_ascii=False, sort_keys=True) + "\n")
+
+    def reaplicar_decisoes(self) -> list[str]:
+        """Reaplica nomear/aprovar/rejeitar apos reconstruir; devolve as que nao se aplicam mais."""
+        arq = self.pasta / "decisoes.jsonl"
+        falhas = []
+        if not arq.exists():
+            return falhas
+        for linha in arq.read_text(encoding="utf-8").splitlines():
+            d = json.loads(linha)
+            try:
+                if d["acao"] == "nomear":
+                    self.nomear(d["categoria"], d["id"], d["nome"], d["por"], registrar=False)
+                elif d["acao"] == "aprovar":
+                    self.aprovar(d["categoria"], d["id"], d["por"], registrar=False)
+                elif d["acao"] == "rejeitar":
+                    self.rejeitar(d["categoria"], d["id"], d["por"], d["motivo"], registrar=False)
+            except ErroConhecimento as e:
+                falhas.append(f"{d['acao']} {d['id']}: {e}")
+        return falhas
+
+    def nomear(self, cat: str, item_id: str, nome: str, por: str, registrar: bool = True) -> dict:
         """Revisao humana: nome legivel. Nao muda o estado de validacao."""
         item = self._exigir(cat, item_id)
+        if registrar:
+            self._decisao("nomear", cat, item_id, por, nome=nome)
         anterior, item["nome"], item["atualizado_em"] = item.get("nome"), nome, agora()
         self._gravar(cat, item)
         self._historico("nomeado", cat, item_id, de=anterior, para=nome, por=por)
         return item
 
-    def rejeitar(self, cat: str, item_id: str, por: str, motivo: str) -> dict:
+    def rejeitar(self, cat: str, item_id: str, por: str, motivo: str, registrar: bool = True) -> dict:
         item = self._exigir(cat, item_id)
+        if registrar:
+            self._decisao("rejeitar", cat, item_id, por, motivo=motivo)
         item["rejeicao"] = {"por": por, "motivo": motivo, "quando": agora()}
         return self._mudar_estado(cat, item, "OBSOLETO", por)
 
